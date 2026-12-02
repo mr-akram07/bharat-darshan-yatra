@@ -156,7 +156,17 @@ npm run preview
 
 ## Screenshots
 
-- `[Screenshot Placeholder: Home Page – Desktop & Mobile]`
-- `[Screenshot Placeholder: Yatra Packages Filtering & Sorting]`
-- `[Screenshot Placeholder: Dynamic Package Detail & Sticky Enquiry Form]`
-- `[Screenshot Placeholder: Gallery Lightbox & Offers Countdown]`
+### Home Page (Desktop & Mobile)
+![Home Page Desktop](screenshots/home-desktop.png)
+![Home Page Mobile](screenshots/home-mobile.PNG)
+
+### Yatra Packages (Filters & Cards)
+![Yatra Packages](screenshots/Yatra-packages.png)
+
+### Gallery & Offers
+![Gallery Page](screenshots/Gallery.png)
+![Offers Page](screenshots/Offers.png)
+
+### Booking Enquiry Form (Desktop & Mobile)
+![Enquiry Form Desktop](screenshots/Enquiry%20Form.png)
+![Enquiry Form Mobile](screenshots/Enquiry-mobile.png)
