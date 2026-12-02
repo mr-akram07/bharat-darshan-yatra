@@ -3,7 +3,9 @@
 **Tagline:** *Discover India's Divine Soul*  
 **Developer Name:** Mohd. Akram  
 **Organization:** KeyCode Technology Pvt. Ltd.  
-**Technology:** React.js, Vite, React Router DOM, JavaScript (ES6+), CSS3, Lucide React
+**Technology:** React.js, Vite, React Router DOM, JavaScript (ES6+), CSS3, Lucide React  
+**Live Demo:** https://bharat-darshan-yatra.vercel.app/  
+**GitHub Repository:** https://github.com/mr-akram07/bharat-darshan-yatra
 
 ---
 
