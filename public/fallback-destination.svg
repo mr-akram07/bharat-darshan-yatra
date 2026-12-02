@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#641E16"/>
+      <stop offset="55%" stop-color="#3E1912"/>
+      <stop offset="100%" stop-color="#2B2118"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#C69C45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <circle cx="600" cy="310" r="145" stroke="#C69C45" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 8"/>
+  <path d="M600 185L632 250H568L600 185Z" fill="url(#gold)"/>
+  <path d="M540 262H660L688 320H512L540 262Z" fill="#FFF8EC" fill-opacity="0.92"/>
+  <path d="M485 332H715V382C715 390 708 396 700 396H500C492 396 485 390 485 382V332Z" fill="#C69C45"/>
+  <path d="M575 396V352C575 338 586 328 600 328C614 328 625 338 625 352V396H575Z" fill="#641E16"/>
+  <path d="M180 510C340 430 470 460 600 420C730 460 860 430 1020 510" stroke="#C69C45" stroke-opacity="0.28" stroke-width="2"/>
+  <text x="600" y="485" text-anchor="middle" fill="#FFF8EC" font-family="Georgia, serif" font-size="36" letter-spacing="2">BHARAT DARSHAN YATRA</text>
+  <text x="600" y="530" text-anchor="middle" fill="#C69C45" font-family="sans-serif" font-size="18" letter-spacing="4">DISCOVER INDIA'S DIVINE SOUL</text>
+</svg>
