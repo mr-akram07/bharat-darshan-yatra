@@ -3,13 +3,15 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { Menu, X, Compass, ChevronDown } from 'lucide-react';
 import { packages } from '../data/packages';
 
-const navItems = [
-  { to: '/', label: 'Home' },
-  { type: 'dropdown', label: 'Packages' },
-  { to: '/heritage-tours', label: 'Heritage Tours' },
-  { to: '/departures', label: 'Departures' },
-  { to: '/temple-info', label: 'Temple Info' },
-  { to: '/yatri-guide', label: 'Yatri Guide' },
+const packageDropdownLinks = [
+  { to: '/yatra-packages', label: 'Yatra Packages', meta: '6 Sacred Circuits' },
+  { to: '/heritage-tours', label: 'Heritage Tours', meta: '4 Cultural Trails' },
+  { to: '/departures', label: 'Group Departures', meta: 'Batch Calendar' },
+  { to: '/temple-info', label: 'Temple Info', meta: '8 Major Shrines' },
+  { to: '/yatri-guide', label: 'Yatri Guide', meta: 'Tips & 12 FAQs' }
+];
+
+const topNavLinks = [
   { to: '/gallery', label: 'Gallery' },
   { to: '/offers', label: 'Offers' },
   { to: '/about', label: 'About Us' },
@@ -23,8 +25,9 @@ export default function Navbar() {
   const { pathname } = useLocation();
   const dropdownRef = useRef(null);
 
-  const isPackagesActive =
-    pathname === '/yatra-packages' || pathname.startsWith('/package/');
+  const isPackagesMenuActive =
+    packageDropdownLinks.some((item) => pathname === item.to) ||
+    pathname.startsWith('/package/');
 
   useEffect(() => {
     setMenuOpen(false);
@@ -72,77 +75,87 @@ export default function Navbar() {
 
         <nav aria-label="Primary Navigation">
           <ul className="nav-links-desktop">
-            {navItems.map((item) => {
-              if (item.type === 'dropdown') {
-                return (
-                  <li
-                    key="packages-dropdown"
-                    ref={dropdownRef}
-                    className={`nav-dropdown ${dropdownOpen ? 'open' : ''}`}
-                    onMouseEnter={() => setDropdownOpen(true)}
-                    onMouseLeave={() => setDropdownOpen(false)}
-                  >
-                    <button
-                      type="button"
-                      className={`nav-link nav-dropdown-trigger ${
-                        isPackagesActive ? 'active' : ''
-                      }`}
-                      aria-expanded={dropdownOpen}
-                      aria-haspopup="true"
-                      onClick={() => setDropdownOpen((prev) => !prev)}
-                    >
-                      <span>{item.label}</span>
-                      <ChevronDown
-                        size={14}
-                        className={`nav-caret ${dropdownOpen ? 'rotated' : ''}`}
-                        aria-hidden="true"
-                      />
-                    </button>
+            <li>
+              <NavLink
+                to="/"
+                end
+                className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
+              >
+                Home
+              </NavLink>
+            </li>
 
-                    <div className="nav-dropdown-menu" role="menu">
-                      <Link
-                        to="/yatra-packages"
-                        className="nav-dropdown-item nav-dropdown-all"
-                        role="menuitem"
-                        onClick={() => setDropdownOpen(false)}
-                      >
-                        <span>All Yatra Packages</span>
-                        <span className="nav-dropdown-meta">View All 6</span>
-                      </Link>
-                      <div className="nav-dropdown-divider" />
-                      {packages.map((pkg) => (
-                        <Link
-                          key={pkg.id}
-                          to={`/package/${pkg.id}`}
-                          className={`nav-dropdown-item ${
-                            pathname === `/package/${pkg.id}` ? 'current' : ''
-                          }`}
-                          role="menuitem"
-                          onClick={() => setDropdownOpen(false)}
-                        >
-                          <span>{pkg.title}</span>
-                          <span className="nav-dropdown-meta">
-                            {pkg.nights}N / {pkg.days}D
-                          </span>
-                        </Link>
-                      ))}
-                    </div>
-                  </li>
-                );
-              }
+            <li
+              ref={dropdownRef}
+              className={`nav-dropdown ${dropdownOpen ? 'open' : ''}`}
+              onMouseEnter={() => setDropdownOpen(true)}
+              onMouseLeave={() => setDropdownOpen(false)}
+            >
+              <button
+                type="button"
+                className={`nav-link nav-dropdown-trigger ${
+                  isPackagesMenuActive ? 'active' : ''
+                }`}
+                aria-expanded={dropdownOpen}
+                aria-haspopup="true"
+                onClick={() => setDropdownOpen((prev) => !prev)}
+              >
+                <span>Packages</span>
+                <ChevronDown
+                  size={14}
+                  className={`nav-caret ${dropdownOpen ? 'rotated' : ''}`}
+                  aria-hidden="true"
+                />
+              </button>
 
-              return (
-                <li key={item.to}>
-                  <NavLink
+              <div className="nav-dropdown-menu" role="menu">
+                {packageDropdownLinks.map((item) => (
+                  <Link
+                    key={item.to}
                     to={item.to}
-                    end={item.to === '/'}
-                    className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
+                    className={`nav-dropdown-item nav-dropdown-all ${
+                      pathname === item.to ? 'current' : ''
+                    }`}
+                    role="menuitem"
+                    onClick={() => setDropdownOpen(false)}
                   >
-                    {item.label}
-                  </NavLink>
-                </li>
-              );
-            })}
+                    <span>{item.label}</span>
+                    <span className="nav-dropdown-meta">{item.meta}</span>
+                  </Link>
+                ))}
+
+                <div className="nav-dropdown-divider" />
+                <div className="nav-dropdown-heading">Featured Yatras</div>
+
+                {packages.map((pkg) => (
+                  <Link
+                    key={pkg.id}
+                    to={`/package/${pkg.id}`}
+                    className={`nav-dropdown-item ${
+                      pathname === `/package/${pkg.id}` ? 'current' : ''
+                    }`}
+                    role="menuitem"
+                    onClick={() => setDropdownOpen(false)}
+                  >
+                    <span>{pkg.title}</span>
+                    <span className="nav-dropdown-meta">
+                      {pkg.nights}N / {pkg.days}D
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </li>
+
+            {topNavLinks.map((item) => (
+              <li key={item.to}>
+                <NavLink
+                  to={item.to}
+                  className={({ isActive }) => `nav-link ${isActive ? 'active' : ''}`}
+                >
+                  {item.label}
+                </NavLink>
+              </li>
+            ))}
           </ul>
         </nav>
 
@@ -182,12 +195,12 @@ export default function Navbar() {
               <button
                 type="button"
                 className={`mobile-nav-link mobile-nav-trigger ${
-                  isPackagesActive ? 'active' : ''
+                  isPackagesMenuActive ? 'active' : ''
                 }`}
                 aria-expanded={mobilePkgOpen}
                 onClick={() => setMobilePkgOpen((prev) => !prev)}
               >
-                <span>Yatra Packages</span>
+                <span>Packages &amp; Guide</span>
                 <ChevronDown
                   size={16}
                   className={`nav-caret ${mobilePkgOpen ? 'rotated' : ''}`}
@@ -196,14 +209,17 @@ export default function Navbar() {
 
               {mobilePkgOpen && (
                 <div className="mobile-submenu">
-                  <NavLink
-                    to="/yatra-packages"
-                    className={({ isActive }) =>
-                      `mobile-submenu-link ${isActive ? 'active' : ''}`
-                    }
-                  >
-                    All Yatra Packages (6)
-                  </NavLink>
+                  {packageDropdownLinks.map((item) => (
+                    <NavLink
+                      key={item.to}
+                      to={item.to}
+                      className={({ isActive }) =>
+                        `mobile-submenu-link ${isActive ? 'active' : ''}`
+                      }
+                    >
+                      {item.label} ({item.meta})
+                    </NavLink>
+                  ))}
                   {packages.map((pkg) => (
                     <NavLink
                       key={pkg.id}
@@ -219,20 +235,18 @@ export default function Navbar() {
               )}
             </li>
 
-            {navItems
-              .filter((item) => item.to && item.to !== '/')
-              .map((item) => (
-                <li key={item.to}>
-                  <NavLink
-                    to={item.to}
-                    className={({ isActive }) =>
-                      `mobile-nav-link ${isActive ? 'active' : ''}`
-                    }
-                  >
-                    {item.label}
-                  </NavLink>
-                </li>
-              ))}
+            {topNavLinks.map((item) => (
+              <li key={item.to}>
+                <NavLink
+                  to={item.to}
+                  className={({ isActive }) =>
+                    `mobile-nav-link ${isActive ? 'active' : ''}`
+                  }
+                >
+                  {item.label}
+                </NavLink>
+              </li>
+            ))}
           </ul>
           <Link
             to="/contact"

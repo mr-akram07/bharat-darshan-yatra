@@ -369,7 +369,7 @@ h5 {
 .nav-links-desktop {
   display: flex;
   align-items: center;
-  gap: 0.72rem;
+  gap: 1.35rem;
   list-style: none;
 }
 
@@ -494,6 +494,15 @@ h5 {
   margin: 0.35rem 0.4rem;
 }
 
+.nav-dropdown-heading {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--saffron-hover);
+  padding: 0.25rem 0.72rem 0.2rem;
+}
+
 .nav-actions {
   display: flex;
   align-items: center;
@@ -595,7 +604,7 @@ h5 {
   font-weight: 500;
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 960px) {
   .nav-links-desktop {
     display: none;
   }
