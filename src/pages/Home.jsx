@@ -56,6 +56,39 @@ const whyChooseItems = [
   }
 ];
 
+const heroSlides = [
+  {
+    image:
+      'https://images.pexels.com/photos/16152405/pexels-photo-16152405/free-photo-of-crowds-of-people-by-a-mountain-temple.jpeg?auto=compress&cs=tinysrgb&w=1400',
+    location: 'Kedarnath Dham • Garhwal Himalayas',
+    alt: 'Kedarnath Temple framed by Himalayan peaks'
+  },
+  {
+    image:
+      'https://images.pexels.com/photos/28819288/pexels-photo-28819288.jpeg?auto=compress&cs=tinysrgb&w=1400',
+    location: 'Varanasi Ghats • Sacred Ganga Aarti',
+    alt: 'Evening Ganga Aarti ceremony on Varanasi ghats'
+  },
+  {
+    image:
+      'https://images.pexels.com/photos/38636300/pexels-photo-38636300/free-photo-of-scenic-view-of-badrinath-temple-in-the-himalayas.jpeg?auto=compress&cs=tinysrgb&w=1400',
+    location: 'Badrinath Dham • Chamoli, Uttarakhand',
+    alt: 'Shri Badrinath Temple nestled in the Himalayas'
+  },
+  {
+    image:
+      'https://images.pexels.com/photos/39356962/pexels-photo-39356962/free-photo-of-illuminated-meenakshi-amman-temple-at-night.jpeg?auto=compress&cs=tinysrgb&w=1400',
+    location: 'Meenakshi Amman Temple • Madurai',
+    alt: 'Illuminated Meenakshi Amman Temple gopuram at night'
+  },
+  {
+    image:
+      'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1400&q=80',
+    location: 'Taj Mahal • Golden Triangle Heritage',
+    alt: 'Taj Mahal marble monument at dawn in Agra'
+  }
+];
+
 export default function Home() {
   usePageMeta(
     'Home – Discover India’s Divine Soul',
@@ -81,8 +114,7 @@ export default function Home() {
   return (
     <>
       <Hero
-        image="https://images.pexels.com/photos/16152405/pexels-photo-16152405/free-photo-of-crowds-of-people-by-a-mountain-temple.jpeg?auto=compress&cs=tinysrgb&w=1200"
-        imageAlt="Kedarnath Temple framed by Himalayan peaks"
+        slides={heroSlides}
         eyebrow="Bharat Darshan Yatra • Sacred Pilgrimage & Heritage"
         title="Experience the Divine. Discover Incredible India."
         subtitle="Thoughtfully curated pilgrimage yatras, sacred temple circuits, and royal heritage journeys crafted for devotees, families, and senior travelers."
@@ -215,10 +247,15 @@ export default function Home() {
                 <SafeImage src={temple.image} alt={temple.name} />
                 <div className="temple-mini-overlay">
                   <h3>{temple.shortName}</h3>
-                  <span>
-                    <MapPin size={13} />
-                    {temple.location}
-                  </span>
+                  <div className="temple-mini-meta">
+                    <span>
+                      <MapPin size={13} />
+                      {temple.location}
+                    </span>
+                    <span className="temple-mini-cta">
+                      Darshan Info <ArrowRight size={13} />
+                    </span>
+                  </div>
                 </div>
               </Link>
             ))}
@@ -232,7 +269,7 @@ export default function Home() {
           <SectionHeading
             eyebrow="Scheduled Batches (Illustrative)"
             title="Upcoming Group Departures"
-            subtitle="Join fellow devotees on guided seasonal departures. Seat counts and schedules shown below are illustrative demo data."
+            subtitle="Join fellow devotees on guided seasonal departures. Schedules and pricing shown below are illustrative demo data."
           />
 
           <DepartureTable departures={upcomingDepartures} />

@@ -13,13 +13,15 @@
 
 **Bharat Darshan Yatra** is a responsive, static pilgrimage and heritage travel web application built with React.js and Vite. Designed with a warm Indian editorial aesthetic—featuring Deep Maroon, Saffron, Warm Cream, and Gold accents paired with *Playfair Display* and *Poppins* typography—the platform showcases sacred yatra circuits, cultural heritage tours, temple darshan references, interactive galleries, and client-side enquiry workflows.
 
-> **Demo Disclaimer:** All pricing, group departure seat counts, promotional offers, testimonials, team profiles, and contact details are illustrative demonstration data. No backend server or payment gateway is connected.
+> **Demo Disclaimer:** All pricing, departure schedules, promotional offers, testimonials, team profiles, and contact details are illustrative demonstration data. No backend server or payment gateway is connected.
 
 ---
 
 ## Key Features
 
 - **11 Complete Routes + Custom 404 Page** powered by React Router DOM
+- **Full-Width Hero Destination Carousel** with smooth crossfade transitions, destination badges, auto-play pause on hover, and slide controls
+- **Compact Sticky Navbar with Packages Dropdown** providing 1-click access to all 6 yatra circuits on desktop and mobile
 - **Dynamic Package Details (`/package/:id`)** with expandable day-wise itineraries, hotel/transport details, price breakdowns, related packages, and a sticky enquiry card
 - **Interactive Search, Filtering & Sorting** on Home Hero, Yatra Packages, Group Departures, and Gallery
 - **Editorial Heritage Tours** with interactive multi-photo switchers and Lightbox zoom

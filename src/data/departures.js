@@ -6,10 +6,8 @@ export const departures = [
     yatraName: 'Varanasi-Ayodhya Yatra',
     duration: '4 Nights / 5 Days',
     category: 'Sacred River & Temple Circuit',
-    seatsAvailable: 5,
-    totalSeats: 24,
     price: 16800,
-    status: 'Few Seats Left',
+    status: 'Open for Enquiry',
     month: 'January 2027'
   },
   {
@@ -19,10 +17,8 @@ export const departures = [
     yatraName: 'Tirupati Balaji Darshan',
     duration: '2 Nights / 3 Days',
     category: 'South India Temple Yatra',
-    seatsAvailable: 14,
-    totalSeats: 20,
     price: 11400,
-    status: 'Available',
+    status: 'Scheduled Batch',
     month: 'January 2027'
   },
   {
@@ -32,10 +28,8 @@ export const departures = [
     yatraName: 'Rameswaram-Madurai Yatra',
     duration: '4 Nights / 5 Days',
     category: 'South India Temple Yatra',
-    seatsAvailable: 7,
-    totalSeats: 22,
     price: 18900,
-    status: 'Filling Fast',
+    status: 'Open for Enquiry',
     month: 'February 2027'
   },
   {
@@ -45,10 +39,8 @@ export const departures = [
     yatraName: 'Mathura-Vrindavan Yatra',
     duration: '3 Nights / 4 Days',
     category: 'Bhakti & Braj Darshan',
-    seatsAvailable: 11,
-    totalSeats: 24,
     price: 12900,
-    status: 'Available',
+    status: 'Scheduled Batch',
     month: 'February 2027'
   },
   {
@@ -58,10 +50,8 @@ export const departures = [
     yatraName: 'Vaishno Devi Yatra',
     duration: '3 Nights / 4 Days',
     category: 'Shakti Peeth & Hill Shrine',
-    seatsAvailable: 4,
-    totalSeats: 20,
     price: 13500,
-    status: 'Few Seats Left',
+    status: 'Open for Enquiry',
     month: 'March 2027'
   },
   {
@@ -71,10 +61,8 @@ export const departures = [
     yatraName: 'Varanasi-Ayodhya Yatra',
     duration: '4 Nights / 5 Days',
     category: 'Sacred River & Temple Circuit',
-    seatsAvailable: 16,
-    totalSeats: 24,
     price: 16800,
-    status: 'Available',
+    status: 'Scheduled Batch',
     month: 'March 2027'
   },
   {
@@ -84,10 +72,8 @@ export const departures = [
     yatraName: 'Vaishno Devi Yatra',
     duration: '3 Nights / 4 Days',
     category: 'Shakti Peeth & Hill Shrine',
-    seatsAvailable: 9,
-    totalSeats: 20,
     price: 13500,
-    status: 'Filling Fast',
+    status: 'Open for Enquiry',
     month: 'April 2027'
   },
   {
@@ -97,10 +83,8 @@ export const departures = [
     yatraName: 'Char Dham Yatra',
     duration: '11 Nights / 12 Days',
     category: 'Himalayan Pilgrimage',
-    seatsAvailable: 6,
-    totalSeats: 18,
     price: 34500,
-    status: 'Filling Fast',
+    status: 'Seasonal Batch',
     month: 'May 2027'
   },
   {
@@ -110,10 +94,8 @@ export const departures = [
     yatraName: 'Char Dham Yatra',
     duration: '11 Nights / 12 Days',
     category: 'Himalayan Pilgrimage',
-    seatsAvailable: 12,
-    totalSeats: 18,
     price: 34500,
-    status: 'Available',
+    status: 'Open for Enquiry',
     month: 'May 2027'
   },
   {
@@ -123,10 +105,8 @@ export const departures = [
     yatraName: 'Char Dham Yatra',
     duration: '11 Nights / 12 Days',
     category: 'Himalayan Pilgrimage',
-    seatsAvailable: 3,
-    totalSeats: 18,
     price: 34500,
-    status: 'Few Seats Left',
+    status: 'Seasonal Batch',
     month: 'June 2027'
   }
 ];

@@ -9,7 +9,7 @@ import DepartureTable from '../components/DepartureTable';
 export default function Departures() {
   usePageMeta(
     'Group Departures',
-    'View upcoming fixed group departure dates, available seats, and indicative yatra pricing across India.'
+    'View upcoming fixed group departure dates and indicative yatra pricing across India.'
   );
 
   const [searchParams, setSearchParams] = useSearchParams();
@@ -62,8 +62,8 @@ export default function Departures() {
           <div className="notice-banner">
             <Info size={18} style={{ color: '#D97706', flexShrink: 0, marginTop: '2px' }} />
             <div>
-              <strong>Illustrative Demo Schedule:</strong> All departure dates, seat counts, and
-              statuses shown below are illustrative demo data for demonstration purposes. Clicking{' '}
+              <strong>Illustrative Demo Schedule:</strong> All departure dates and batch
+              schedules shown below are illustrative demo data for demonstration purposes. Clicking{' '}
               <em>Booking Enquiry</em> opens our contact form prefilled with your selected batch.
             </div>
           </div>

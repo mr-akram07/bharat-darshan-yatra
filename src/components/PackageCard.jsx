@@ -35,17 +35,22 @@ export default function PackageCard({ pkg }) {
         </span>
       </div>
 
-      <div className="package-card-body">
+        <div className="package-card-body">
         <h3 className="package-card-title">{pkg.title}</h3>
         <p className="package-card-desc">{pkg.shortDescription}</p>
 
         {pkg.temples?.length > 0 && (
           <ul className="package-highlights-list" aria-label="Temples covered">
-            {pkg.temples.slice(0, 3).map((temple) => (
+            {pkg.temples.slice(0, 2).map((temple) => (
               <li key={temple} className="package-highlight-chip">
                 {temple}
               </li>
             ))}
+            {pkg.temples.length > 2 && (
+              <li className="package-highlight-chip package-highlight-more">
+                +{pkg.temples.length - 2} more
+              </li>
+            )}
           </ul>
         )}
 

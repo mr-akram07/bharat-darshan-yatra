@@ -1,10 +1,10 @@
 import { useNavigate } from 'react-router-dom';
-import { Calendar, Users, ArrowRight } from 'lucide-react';
+import { Calendar, ArrowRight } from 'lucide-react';
 
 function getStatusClass(status) {
-  if (status === 'Available') return 'status-badge status-available';
-  if (status === 'Filling Fast') return 'status-badge status-filling';
-  return 'status-badge status-few';
+  if (status === 'Open for Enquiry') return 'status-badge status-available';
+  if (status === 'Seasonal Batch') return 'status-badge status-filling';
+  return 'status-badge status-available';
 }
 
 export default function DepartureTable({ departures = [] }) {
@@ -39,9 +39,8 @@ export default function DepartureTable({ departures = [] }) {
               <th>Departure Date</th>
               <th>Yatra Name</th>
               <th>Duration</th>
-              <th>Available Seats</th>
               <th>Starting Price</th>
-              <th>Status</th>
+              <th>Schedule</th>
               <th>Action</th>
             </tr>
           </thead>
@@ -56,9 +55,6 @@ export default function DepartureTable({ departures = [] }) {
                   <div style={{ fontSize: '0.78rem', color: '#5C4B3B' }}>{dep.category}</div>
                 </td>
                 <td style={{ whiteSpace: 'nowrap' }}>{dep.duration}</td>
-                <td style={{ whiteSpace: 'nowrap' }}>
-                  {dep.seatsAvailable} / {dep.totalSeats} seats
-                </td>
                 <td style={{ fontWeight: 600, whiteSpace: 'nowrap' }}>
                   ₹{dep.price.toLocaleString('en-IN')}
                 </td>
@@ -127,9 +123,9 @@ export default function DepartureTable({ departures = [] }) {
               }}
             >
               <div>
-                <div style={{ fontSize: '0.78rem', color: '#5C4B3B', display: 'flex', alignItems: 'center', gap: '0.3rem' }}>
-                  <Users size={13} /> {dep.seatsAvailable} seats left
-                </div>
+                <span style={{ display: 'block', fontSize: '0.72rem', color: '#5C4B3B' }}>
+                  Starting Price
+                </span>
                 <strong style={{ fontSize: '1.1rem', color: '#641E16' }}>
                   ₹{dep.price.toLocaleString('en-IN')}
                 </strong>
