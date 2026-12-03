@@ -99,8 +99,9 @@ export default function Footer() {
 
         <div className="footer-bottom">
           <p>
-            © {new Date().getFullYear()} Bharat Darshan Yatra • Developed for KeyCode Technology
-            Pvt. Ltd.
+            © {new Date().getFullYear()} Bharat Darshan Yatra • Developed by{' '}
+            <strong style={{ color: '#DFBD72', fontWeight: 600 }}>Mohd Akram</strong> for KeyCode
+            Technology Pvt. Ltd.
           </p>
           <div style={{ display: 'flex', gap: '1.25rem', flexWrap: 'wrap' }}>
             <Link to="/gallery">Photo Gallery</Link>
