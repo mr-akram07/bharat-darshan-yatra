@@ -26,10 +26,10 @@ export const galleryImages = [
   {
     id: 'gal-04',
     image:
-      'https://images.pexels.com/photos/38122489/pexels-photo-38122489/free-photo-of-vibrant-architectural-detail-of-hindu-temple-gopuram.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    title: 'Sculpted Dravidian Temple Gopuram',
+      'https://images.pexels.com/photos/10557476/pexels-photo-10557476.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    title: 'Illuminated Sri Venkateswara Temple, Tirumala',
     category: 'Temples',
-    location: 'South India'
+    location: 'Tirupati, Andhra Pradesh'
   },
   {
     id: 'gal-05',
@@ -90,10 +90,10 @@ export const galleryImages = [
   {
     id: 'gal-12',
     image:
-      'https://images.pexels.com/photos/5690494/pexels-photo-5690494.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    title: 'Heritage Temple Spire & Stone Pillars',
+      'https://images.pexels.com/photos/35058440/pexels-photo-35058440.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    title: 'Mata Vaishno Devi Shrine Amidst Trikuta Hills',
     category: 'Temples',
-    location: 'Tamil Nadu'
+    location: 'Katra, Jammu & Kashmir'
   },
   {
     id: 'gal-13',
@@ -122,18 +122,18 @@ export const galleryImages = [
   {
     id: 'gal-16',
     image:
-      'https://images.pexels.com/photos/17443849/pexels-photo-17443849/free-photo-of-facede-of-chandra-mahal-in-jaipur.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    title: 'Chandra Mahal Royal Facade',
+      'https://images.pexels.com/photos/39605923/pexels-photo-39605923/free-photo-of-historic-amer-fort-in-jaipur-india.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    title: 'Amer Fort Hilltop Ramparts',
     category: 'Heritage',
     location: 'Jaipur, Rajasthan'
   },
   {
     id: 'gal-17',
     image:
-      'https://images.pexels.com/photos/33779661/pexels-photo-33779661/free-photo-of-ornate-indian-palace-with-intricate-architecture.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    title: 'Rajput Palace Royal Pavilion',
+      'https://images.pexels.com/photos/13045461/pexels-photo-13045461.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    title: 'Mehrangarh Fort Overlooking the Blue City',
     category: 'Heritage',
-    location: 'Rajasthan'
+    location: 'Jodhpur, Rajasthan'
   },
   {
     id: 'gal-18',
@@ -170,10 +170,18 @@ export const galleryImages = [
   {
     id: 'gal-22',
     image:
-      'https://images.pexels.com/photos/36392913/pexels-photo-36392913/free-photo-of-konark-sun-temple-with-visitors-in-odisha.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    title: 'Konark Sun Temple Heritage Complex',
+      'https://images.pexels.com/photos/32089411/pexels-photo-32089411/free-photo-of-scenic-view-of-badami-temples-in-karnataka-india.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    title: 'Badami Rock-Cut Temple Complex',
     category: 'Heritage',
-    location: 'Konark, Odisha'
+    location: 'Badami, Karnataka'
+  },
+  {
+    id: 'gal-22b',
+    image:
+      'https://images.pexels.com/photos/14094276/pexels-photo-14094276.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    title: 'Red Fort (Lal Qila) Ramparts',
+    category: 'Heritage',
+    location: 'New Delhi'
   },
   {
     id: 'gal-23',
@@ -202,10 +210,10 @@ export const galleryImages = [
   {
     id: 'gal-26',
     image:
-      'https://images.pexels.com/photos/35672518/pexels-photo-35672518/free-photo-of-winter-wonderland-in-gulmarg-s-snowy-landscape.jpeg?auto=compress&cs=tinysrgb&w=1200',
-    title: 'Snow-Crowned Northern Valleys',
+      'https://images.pexels.com/photos/18453479/pexels-photo-18453479.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    title: 'Trikuta Hill Panorama Near Katra',
     category: 'Mountains',
-    location: 'Jammu & Kashmir'
+    location: 'Katra, Jammu & Kashmir'
   },
   {
     id: 'gal-27',

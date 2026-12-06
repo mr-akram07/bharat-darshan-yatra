@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Clock, Calendar, Landmark, Ticket, ArrowRight, Info } from 'lucide-react';
+import { Clock, Calendar, Landmark, Ticket, ArrowRight, Info, Check } from 'lucide-react';
 import { usePageMeta } from '../utils/usePageMeta';
 import { heritageTours } from '../data/heritageTours';
 import Hero from '../components/Hero';
@@ -103,23 +103,71 @@ export default function HeritageTours() {
                   <h2 style={{ fontSize: 'clamp(1.5rem, 2.5vw, 2.05rem)', color: '#641E16', marginBottom: '0.5rem' }}>
                     {tour.title}
                   </h2>
-                  <p
+
+                  <div
                     style={{
-                      display: 'inline-flex',
+                      display: 'flex',
+                      flexWrap: 'wrap',
                       alignItems: 'center',
-                      gap: '0.4rem',
-                      fontSize: '0.88rem',
-                      fontWeight: 600,
-                      color: '#B45309',
-                      marginBottom: '1rem'
+                      justifyContent: 'space-between',
+                      gap: '0.75rem',
+                      marginBottom: '1rem',
+                      paddingBottom: '0.75rem',
+                      borderBottom: '1px solid #E5D6BF'
                     }}
                   >
-                    <Clock size={15} /> {tour.duration}
-                  </p>
+                    <p
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '0.4rem',
+                        fontSize: '0.88rem',
+                        fontWeight: 600,
+                        color: '#B45309'
+                      }}
+                    >
+                      <Clock size={15} /> {tour.duration}
+                    </p>
 
-                  <p style={{ color: '#2B2118', fontSize: '0.95rem', marginBottom: '1.15rem' }}>
+                    <div>
+                      <span className="price-label">Starting Price (Per Person, Incl. 5% GST)</span>
+                      <span className="price-value">
+                        ₹{tour.startingPrice.toLocaleString('en-IN')}
+                      </span>
+                      {tour.originalPrice > tour.startingPrice && (
+                        <span className="price-original">
+                          ₹{tour.originalPrice.toLocaleString('en-IN')}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  <p style={{ color: '#2B2118', fontSize: '0.95rem', marginBottom: '1rem' }}>
                     {tour.historicalBackground}
                   </p>
+
+                  {tour.inclusions?.length > 0 && (
+                    <ul
+                      style={{
+                        listStyle: 'none',
+                        display: 'grid',
+                        gap: '0.35rem',
+                        marginBottom: '1rem',
+                        fontSize: '0.85rem',
+                        color: '#2B2118'
+                      }}
+                    >
+                      {tour.inclusions.map((inc) => (
+                        <li
+                          key={inc}
+                          style={{ display: 'flex', gap: '0.45rem', alignItems: 'flex-start' }}
+                        >
+                          <Check size={15} color="#166534" style={{ flexShrink: 0, marginTop: '3px' }} />
+                          <span>{inc}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
 
                   <div style={{ marginBottom: '1rem' }}>
                     <h3

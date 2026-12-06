@@ -7,7 +7,7 @@ export const packages = [
     duration: '11 Nights / 12 Days',
     nights: 11,
     days: 12,
-    startingPrice: 34500,
+    startingPrice: 34650,
     originalPrice: 39500,
     illustrativeRating: 4.9,
     illustrativeReviews: 128,
@@ -19,8 +19,8 @@ export const packages = [
     gallery: [
       'https://images.pexels.com/photos/16152405/pexels-photo-16152405/free-photo-of-crowds-of-people-by-a-mountain-temple.jpeg?auto=compress&cs=tinysrgb&w=1200',
       'https://images.pexels.com/photos/38636300/pexels-photo-38636300/free-photo-of-scenic-view-of-badrinath-temple-in-the-himalayas.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/19019323/pexels-photo-19019323/free-photo-of-barren-mountains-peaks.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/19041828/pexels-photo-19041828/free-photo-of-village-by-river.jpeg?auto=compress&cs=tinysrgb&w=1200'
+      'https://images.pexels.com/photos/29375777/pexels-photo-29375777/free-photo-of-picturesque-himalayan-village-by-riverside.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/12990547/pexels-photo-12990547.jpeg?auto=compress&cs=tinysrgb&w=1200'
     ],
     shortDescription:
       'Embark on Uttarakhand’s sacred circuit across Yamunotri, Gangotri, Kedarnath, and Badrinath amidst towering Himalayan peaks.',
@@ -40,7 +40,7 @@ export const packages = [
       'Experienced mountain tour coordinator throughout the 12-day yatra'
     ],
     inclusions: [
-      '11 nights accommodation in clean, pilgrim-friendly hotels / camps on twin or triple sharing',
+      '11 nights accommodation in verified pilgrim-friendly hotels / camps on twin or triple sharing',
       'Pure vegetarian breakfast and dinner throughout the journey',
       'Point-to-point mountain-capable AC/Non-AC transport (AC switched off on steep hills)',
       'Experienced yatra coordinator and local driver familiar with Garhwal terrain',
@@ -54,28 +54,46 @@ export const packages = [
     ],
     hotelDetails: [
       {
-        city: 'Haridwar / Rishikesh (1 Night)',
-        stay: '3-Star Heritage Riverfront Hotel / Equivalent'
+        city: 'Haridwar (1 Night)',
+        stay: 'Hotel Ganga Heritage / Classic Residency (3-Star) or Equivalent',
+        roomType: 'Deluxe AC Room • Twin / Triple Sharing',
+        meals: 'Breakfast & Sattvic Dinner',
+        proximity: '~2.5 km from Har Ki Pauri'
       },
       {
         city: 'Barkot (2 Nights)',
-        stay: 'Mountain View Deluxe Resort / Equivalent'
+        stay: 'Yamuna Valley Retreat / Camp Nirvana or Equivalent',
+        roomType: 'Standard Mountain View Room with Hot Water',
+        meals: 'Breakfast & Sattvic Dinner',
+        proximity: 'En route to Janki Chatti base'
       },
       {
         city: 'Uttarkashi (2 Nights)',
-        stay: 'Bhagirathi Valley Comfort Stay / Equivalent'
+        stay: 'Hotel Bhagirathi Palace / Shivam Residency or Equivalent',
+        roomType: 'Deluxe River-Side Room with Extra Blankets',
+        meals: 'Breakfast & Sattvic Dinner',
+        proximity: '~1.5 km from Kashi Vishwanath Uttarkashi'
       },
       {
         city: 'Guptkashi / Sitapur (2 Nights)',
-        stay: 'Mandakini Ridge Retreat / Equivalent'
+        stay: 'Mandakini Ridge Retreat / Kedar Valley Resort or Equivalent',
+        roomType: 'Comfort Valley Room with Geyser & Heater (on request)',
+        meals: 'Breakfast & Sattvic Dinner',
+        proximity: '~25 km from Sonprayag shuttle point'
       },
       {
         city: 'Kedarnath Top (1 Night)',
-        stay: 'Basic Heated Pilgrim Guesthouse / GMVN Camp'
+        stay: 'GMVN Pilgrim Cottages / Heated Tent Camp or Equivalent',
+        roomType: 'Multi-Sharing Pilgrim Room / Insulated Tent',
+        meals: 'Simple Hot Vegetarian Dinner & Morning Tea',
+        proximity: '~400–700 m walk to Kedarnath Shrine'
       },
       {
-        city: 'Badrinath (1 Night) & Rudraprayag / Pipalkoti (2 Nights)',
-        stay: 'Himalayan Pilgrim Lodge & Alaknanda Riverside Hotel'
+        city: 'Badrinath (1 Night) & Pipalkoti / Rudraprayag (2 Nights)',
+        stay: 'Hotel Narayan Palace Badrinath & Alaknanda River View Lodge',
+        roomType: 'Heated Deluxe Pilgrim Room (Badrinath) & Valley View Room',
+        meals: 'Breakfast & Sattvic Dinner',
+        proximity: '~500 m from Badrinath Temple & Tapt Kund'
       }
     ],
     transportDetails:
@@ -87,82 +105,82 @@ export const packages = [
       'Carry valid government photo ID, doctor fitness certificate (recommended for 60+ yatris), and warm thermal layers.'
     ],
     priceBreakdown: [
-      { label: 'Base Yatra Package (Per Person, Twin/Triple Sharing)', amount: 31500 },
-      { label: 'Mountain Transport & Permit Charges', amount: 3000 },
-      { label: 'GST (5% Illustrative)', amount: 1725 }
+      { label: 'Accommodation & Sattvic Meals (11 Nights)', amount: 24000 },
+      { label: 'Mountain Transport, Hill Permits & Coordinator', amount: 9000 },
+      { label: 'GST (5% Included)', amount: 1650 }
     ],
     itinerary: [
       {
         day: 1,
-        title: 'Arrival in Haridwar – Evening Ganga Aarti',
+        title: 'Arrival in Haridwar – Evening Ganga Aarti & Briefing',
         description:
-          'Arrive at Haridwar Railway Station or Dehradun Airport and check in to your hotel. After freshening up, attend the sacred evening Ganga Aarti at Har Ki Pauri and complete yatra briefing with your tour coordinator.'
+          'Morning/afternoon arrival at Haridwar Railway Station or Dehradun Airport (~40 km) and check in at your hotel. Freshen up and proceed by 5:00 PM to Har Ki Pauri to witness the sacred evening Ganga Aarti. Return for yatra briefing, registration document check, and sattvic dinner. Meals: Dinner.'
       },
       {
         day: 2,
-        title: 'Haridwar to Barkot via Mussoorie & Kempty Falls',
+        title: 'Haridwar to Barkot via Mussoorie & Kempty Falls (~185 km / 7–8 hrs)',
         description:
-          'Drive up through the Shivalik foothills past Dehradun and Mussoorie. Stop briefly at Kempty Falls before descending into the Yamuna valley to reach Barkot for dinner and overnight rest.'
+          'After an early breakfast, drive uphill through Dehradun and the pine ridges of Mussoorie. Take a refreshing break near Kempty Falls before descending into the scenic Yamuna valley. Reach Barkot by late afternoon, check in, and rest for the Yamunotri trek ahead. Meals: Breakfast & Dinner.'
       },
       {
         day: 3,
-        title: 'Barkot – Janki Chatti – Yamunotri Darshan – Barkot',
+        title: 'Barkot – Janki Chatti – Yamunotri Darshan – Barkot (~90 km drive + 12 km trek)',
         description:
-          'Early morning drive to Janki Chatti, followed by a 6 km trek (or optional pony/palki) to Yamunotri Temple. Offer prayers at Surya Kund and Divya Shila, take Yamunotri darshan, and return to Barkot by evening.'
+          'Depart at 5:30 AM for Janki Chatti (~45 km). Begin the 6 km uphill walk (or pre-arranged pony/palki) along the Yamuna gorge to Yamunotri Temple (3,293 m). Take holy warmth at Surya Kund, offer prayers at Divya Shila and Yamunotri Dham, and trek back to Janki Chatti for return transfer to Barkot. Meals: Breakfast & Dinner.'
       },
       {
         day: 4,
-        title: 'Barkot to Uttarkashi – Kashi Vishwanath Temple',
+        title: 'Barkot to Uttarkashi – Kashi Vishwanath Temple (~85 km / 4 hrs)',
         description:
-          'Depart for Uttarkashi along scenic pine-clad valleys. Upon arrival, check in and visit the revered Kashi Vishwanath Temple and Shakti Temple before evening rest.'
+          'Enjoy a relaxed breakfast and drive through Brahmkhal and Dharasu bend into Uttarkashi town on the banks of the Bhagirathi River. Check in at your hotel and visit the ancient Kashi Vishwanath Temple and Shakti Temple in the evening. Meals: Breakfast & Dinner.'
       },
       {
         day: 5,
-        title: 'Uttarkashi – Gangotri Darshan – Uttarkashi',
+        title: 'Uttarkashi – Gangotri Darshan via Harsil – Uttarkashi (~200 km round trip)',
         description:
-          'Drive along the Bhagirathi River through Harsil valley to Gangotri. Take a sacred dip at Bhagirathi Shila (weather permitting), perform darshan at Gangotri Temple, and drive back to Uttarkashi.'
+          'Early morning drive through picturesque Harsil apple orchards and the Bhagirathi gorge to Gangotri Dham (3,100 m). Take a holy dip/achaman at Bhagirathi Ghat, perform darshan at Shri Gangotri Temple, and view Surya Kund waterfall before returning to Uttarkashi by evening. Meals: Breakfast & Dinner.'
       },
       {
         day: 6,
-        title: 'Uttarkashi to Guptkashi via Tehri Dam',
+        title: 'Uttarkashi to Guptkashi via Tehri Dam (~220 km / 8–9 hrs)',
         description:
-          'Full-day scenic mountain transfer overlooking the Tehri Reservoir and Mandakini River valley. Arrive in Guptkashi by evening and prepare light daypacks for Kedarnath.'
+          'Set out after early breakfast along the sweeping Tehri Reservoir viewpoint and Tilwara road alongside the Mandakini River. Arrive in Guptkashi/Sitapur by evening, check in, and pack a small overnight backpack (thermals, rain poncho, ID, medicines) for Kedarnath. Meals: Breakfast & Dinner.'
       },
       {
         day: 7,
-        title: 'Guptkashi – Sonprayag – Gaurikund – Kedarnath Trek',
+        title: 'Guptkashi – Sonprayag – Gaurikund – Kedarnath Trek (~30 km + 16 km trek)',
         description:
-          'Proceed early to Sonprayag and take local shuttle transport to Gaurikund. Begin the 16 km trek to Kedarnath Temple amidst breathtaking Himalayan vistas. Attend evening aarti at the shrine.'
+          'Transfer early to Sonprayag and board local union jeeps to Gaurikund. Begin the 16–18 km uphill trek past Rambara and Lincholi amidst snow-clad peaks to Kedarnath (3,583 m). Check in to your pilgrim camp/guesthouse and attend the divine evening Sandhya Aarti. Meals: Breakfast & Dinner.'
       },
       {
         day: 8,
         title: 'Kedarnath Morning Darshan – Descent to Guptkashi',
         description:
-          'Participate in early morning darshan at Shri Kedarnath Ji. Begin your descent to Gaurikund and transfer back to Guptkashi/Sitapur for a warm meal and restful night.'
+          'Attend early morning darshan at Shri Kedarnath Jyotirlinga Temple and view Adi Shankaracharya Samadhi. After light refreshments, begin your descent back to Gaurikund, take the shuttle to Sonprayag, and return to Guptkashi/Sitapur for a hot dinner and rest. Meals: Breakfast & Dinner.'
       },
       {
         day: 9,
-        title: 'Guptkashi to Pipalkoti / Joshimath',
+        title: 'Guptkashi to Pipalkoti / Joshimath (~150 km / 6–7 hrs)',
         description:
-          'Drive via Chopta or Rudraprayag-Chamoli along the Alaknanda valley. Enjoy serene mountain stops along the way and check in at Pipalkoti or Joshimath.'
+          'Drive across the verdant Chopta–Gopeshwar ridge or Rudraprayag–Chamoli highway overlooking the Alaknanda River. Arrive at Pipalkoti or Joshimath by afternoon, visit Narsingh Temple (if in Joshimath), and unwind amidst quiet Himalayan surroundings. Meals: Breakfast & Dinner.'
       },
       {
         day: 10,
-        title: 'Joshimath – Badrinath Darshan – Mana Village',
+        title: 'Joshimath – Badrinath Darshan – Mana Village (~45 km / 2 hrs)',
         description:
-          'Morning drive to Badrinath Dham. Visit Tapt Kund and perform darshan at Shri Badrinath Temple. Later visit Mana, the picturesque border village, Vyas Gufa, and Saraswati confluence.'
+          'Morning drive up to Badrinath Dham (3,133 m). Check in, visit the natural hot water spring Tapt Kund, and complete darshan of Shri Badrinath Ji. Afternoon excursion to nearby Mana village—visiting Vyas Gufa, Ganesh Gufa, Bhim Pul, and the Saraswati River origin. Meals: Breakfast & Dinner.'
       },
       {
         day: 11,
-        title: 'Badrinath to Rudraprayag via Devprayag Confluence',
+        title: 'Badrinath to Rudraprayag via Karnaprayag (~160 km / 6 hrs)',
         description:
-          'Attend morning prayers if schedule permits, then descend via Karnaprayag to Rudraprayag. Visit the sacred Panch Prayag viewpoints along the Alaknanda.'
+          'Optional morning prayers at Badrinath before descending along the Alaknanda valley via Vishnuprayag, Nandaprayag, and Karnaprayag. Check in at your riverside hotel in Rudraprayag and enjoy a restful evening. Meals: Breakfast & Dinner.'
       },
       {
         day: 12,
-        title: 'Rudraprayag – Rishikesh – Haridwar Departure',
+        title: 'Rudraprayag – Devprayag – Rishikesh – Haridwar Departure (~165 km / 6 hrs)',
         description:
-          'Drive down past Devprayag (confluence of Bhagirathi and Alaknanda forming the Ganga) and Rishikesh (Ram Jhula & Laxman Jhula). Drop off at Haridwar by evening for onward journey.'
+          'After breakfast, stop at Devprayag to view the sacred confluence of Alaknanda and Bhagirathi forming the Ganga. Continue past Rishikesh (Ram Jhula & Laxman Jhula panoramic stop) to Haridwar Railway Station/hotel drop-off by evening. Meals: Breakfast.'
       }
     ]
   },
@@ -179,7 +197,7 @@ export const packages = [
     illustrativeRating: 4.8,
     illustrativeReviews: 94,
     featured: true,
-    route: 'Varanasi – Sarnath – Prayagraj (optional en route) – Ayodhya – Varanasi',
+    route: 'Varanasi – Sarnath – Ayodhya – Varanasi',
     image:
       'https://images.pexels.com/photos/39121732/pexels-photo-39121732/free-photo-of-scenic-view-of-varanasi-ghats-in-india.jpeg?auto=compress&cs=tinysrgb&w=1200',
     gallery: [
@@ -220,11 +238,17 @@ export const packages = [
     hotelDetails: [
       {
         city: 'Varanasi (2 Nights)',
-        stay: 'Heritage Comfort Hotel near Assi / Sigra'
+        stay: 'Hotel Pinnacle Inn / Temple Town Residency (3-Star) or Equivalent',
+        roomType: 'Deluxe AC Room with Lift & Wi-Fi',
+        meals: 'Breakfast & Sattvic Dinner',
+        proximity: '~2.5 km from Kashi Vishwanath Corridor & Dashashwamedh'
       },
       {
         city: 'Ayodhya (2 Nights)',
-        stay: 'Boutique Pilgrim Residency near Saryu / Ram Path'
+        stay: 'The Ramayana Residency / Saryu Heritage Inn (3-Star) or Equivalent',
+        roomType: 'Executive AC Room with Elder-Friendly Access',
+        meals: 'Breakfast & Sattvic Dinner',
+        proximity: '~2 km from Shri Ram Mandir & Saryu Ghat'
       }
     ],
     transportDetails:
@@ -235,40 +259,40 @@ export const packages = [
       'Carry original Aadhaar or Passport for temple darshan verification.'
     ],
     priceBreakdown: [
-      { label: 'Accommodation & Vegetarian Meals (4 Nights)', amount: 11200 },
-      { label: 'AC Intercity Transfers & Boat Ride', amount: 5600 },
-      { label: 'GST (5% Illustrative)', amount: 840 }
+      { label: 'Hotels & Sattvic Meals (4 Nights)', amount: 11000 },
+      { label: 'AC Intercity Transfers, Boat Ride & Guide', amount: 5000 },
+      { label: 'GST (5% Included)', amount: 800 }
     ],
     itinerary: [
       {
         day: 1,
-        title: 'Arrival in Varanasi – Evening Ganga Aarti',
+        title: 'Arrival in Varanasi – Evening Ganga Aarti at Dashashwamedh Ghat',
         description:
-          'Arrive at Varanasi Airport or Junction and transfer to your hotel. In the evening, proceed to Dashashwamedh Ghat to witness the soul-stirring Ganga Aarti ceremony.'
+          'Meet our coordinator at Varanasi Airport (VNS) or Railway Station (BSB) and transfer to your hotel. After checking in and resting, head out at 4:45 PM by e-rickshaw to Dashashwamedh Ghat to witness the illuminated evening Ganga Aarti and stroll through the historic riverside lanes. Meals: Dinner.'
       },
       {
         day: 2,
-        title: 'Sunrise Boat Ride, Kashi Vishwanath & Sarnath',
+        title: 'Sunrise Ganga Boat Ride, Kashi Vishwanath Corridor & Sarnath',
         description:
-          'Early morning boat ride past Manikarnika and Assi ghats, followed by darshan at Kashi Vishwanath Temple via the corridor. Afternoon visit to Sankat Mochan, Tulsi Manas Mandir, and Sarnath.'
+          'At 5:45 AM, enjoy a peaceful sunrise boat ride from Assi Ghat to Manikarnika Ghat, followed by morning darshan at Shri Kashi Vishwanath Temple, Annapurna Devi, and Vishalakshi Temple. Return for breakfast, then tour Sankat Mochan Hanuman Temple, Tulsi Manas Mandir, and Sarnath Dhamek Stupa in the afternoon. Meals: Breakfast & Dinner.'
       },
       {
         day: 3,
-        title: 'Varanasi to Ayodhya – Saryu Ghat Evening Aarti',
+        title: 'Varanasi to Ayodhya – Ram Ki Paidi & Saryu Ghat Evening Aarti (~215 km / 4.5 hrs)',
         description:
-          'After breakfast, drive approximately 4–5 hours to Ayodhya. Check in and visit Ram Ki Paidi and Saryu Ghat for the tranquil evening Saryu Aarti.'
+          'After breakfast, drive along the Purvanchal corridor to sacred Ayodhya Dham. Check in to your hotel by early afternoon, refresh, and visit Nageshwarnath Temple, Ram Ki Paidi, and Saryu Ghat for the tranquil evening Saryu Aarti. Meals: Breakfast & Dinner.'
       },
       {
         day: 4,
-        title: 'Shri Ram Mandir, Hanuman Garhi & Kanak Bhawan',
+        title: 'Shri Ram Janmabhoomi Mandir, Hanuman Garhi & Kanak Bhawan',
         description:
-          'Morning darshan at Shri Ram Janmabhoomi Mandir, followed by Hanuman Garhi, Kanak Bhawan, and Dashrath Mahal. Evening free to walk along the illuminated Ram Path.'
+          'Proceed early morning for darshan at Shri Ram Janmabhoomi Mandir (using official Trust queue/lockers), followed by climbing the steps of Hanuman Garhi and visiting Kanak Bhawan and Dashrath Mahal. Evening free for devotional shopping and walking along the illuminated Ram Path. Meals: Breakfast & Dinner.'
       },
       {
         day: 5,
-        title: 'Guptar Ghat & Departure from Ayodhya / Varanasi',
+        title: 'Guptar Ghat Visit & Departure from Ayodhya / Varanasi',
         description:
-          'Visit serene Guptar Ghat after breakfast. Proceed to Ayodhya Airport/Station or transfer back to Varanasi for your return journey.'
+          'After breakfast, visit the serene riverbank of Guptar Ghat and Mani Parvat. Check out and transfer to Ayodhya Airport/Station (or drive back to Varanasi Airport/Junction for evening departures). Meals: Breakfast.'
       }
     ]
   },
@@ -280,7 +304,7 @@ export const packages = [
     duration: '3 Nights / 4 Days',
     nights: 3,
     days: 4,
-    startingPrice: 12900,
+    startingPrice: 12600,
     originalPrice: 14900,
     illustrativeRating: 4.8,
     illustrativeReviews: 87,
@@ -325,7 +349,10 @@ export const packages = [
     hotelDetails: [
       {
         city: 'Vrindavan / Mathura (3 Nights)',
-        stay: 'Braj Heritage Resort / Chaitanya Residency or Equivalent'
+        stay: 'Braj Heritage Resort / Hotel Krishna Orchid (3-Star) or Equivalent',
+        roomType: 'Deluxe AC Room • Pure Vegetarian Kitchen',
+        meals: 'Breakfast & Sattvic Dinner (No Onion/Garlic available)',
+        proximity: '~1.5 km from Prem Mandir & ISKCON Vrindavan'
       }
     ],
     transportDetails:
@@ -335,34 +362,34 @@ export const packages = [
       'Temple doors close during afternoon bhog/rest hours (typically 12:30 PM – 4:00 PM); itinerary is paced around open hours.'
     ],
     priceBreakdown: [
-      { label: 'Accommodation & Sattvic Meals (3 Nights)', amount: 8400 },
-      { label: 'AC Transfers & Local Sightseeing', amount: 4500 },
-      { label: 'GST (5% Illustrative)', amount: 645 }
+      { label: 'Accommodation & Sattvic Meals (3 Nights)', amount: 8200 },
+      { label: 'AC Transfers, E-Rickshaws & Braj Guide', amount: 3800 },
+      { label: 'GST (5% Included)', amount: 600 }
     ],
     itinerary: [
       {
         day: 1,
-        title: 'Arrival – Mathura Krishna Janmabhoomi & Vishram Ghat',
+        title: 'Arrival – Mathura Krishna Janmabhoomi & Vishram Ghat Yamuna Aarti',
         description:
-          'Arrive from Delhi or Agra and check in. Visit Shri Krishna Janmabhoomi complex, Dwarkadhish Temple, and attend peaceful evening Yamuna Aarti at Vishram Ghat.'
+          'Morning pickup from Delhi NCR / Agra / Mathura Junction (~150 km from Delhi via Yamuna Expressway) and check in at Vrindavan. Afternoon visit to Shri Krishna Janmabhoomi complex and Dwarkadhish Temple, concluding with the peaceful evening Yamuna Aarti at Vishram Ghat. Meals: Dinner.'
       },
       {
         day: 2,
-        title: 'Vrindavan Temples – Banke Bihari, ISKCON & Prem Mandir',
+        title: 'Vrindavan Darshan – Banke Bihari, Nidhivan, ISKCON & Prem Mandir',
         description:
-          'Morning darshan at Banke Bihari Temple, Radha Vallabh Temple, and Nidhivan. Evening kirtan at ISKCON Krishna Balaram Mandir followed by illuminated Prem Mandir.'
+          'Morning e-rickshaw circuit covering Banke Bihari Temple, Radha Vallabh Temple, Radha Raman, and Nidhivan before afternoon temple closure. Rest during midday bhog hours, then attend evening sandhya kirtan at ISKCON Krishna Balaram Mandir and the glowing marble Prem Mandir light show. Meals: Breakfast & Dinner.'
       },
       {
         day: 3,
-        title: 'Govardhan, Kusum Sarovar & Barsana Excursion',
+        title: 'Govardhan, Kusum Sarovar & Barsana Dham Excursion',
         description:
-          'Morning visit to Govardhan, Radha Kund, and Kusum Sarovar. Afternoon trip to Radha Rani Temple atop Barsana hill and Nandgaon before returning to Vrindavan.'
+          'After breakfast, drive to Govardhan Hill to visit Daan Ghati Temple, Mansi Ganga, Radha Kund, and the heritage sandstone pavilions of Kusum Sarovar. In the afternoon, visit Nand Bhawan in Nandgaon and Shriji Radha Rani Temple atop Barsana hill before returning to Vrindavan. Meals: Breakfast & Dinner.'
       },
       {
         day: 4,
-        title: 'Gokul Visit & Departure',
+        title: 'Gokul – Raman Reti & Return Departure',
         description:
-          'After breakfast, visit Raman Reti and Chaurasi Khamba in Gokul, then depart for Mathura Junction, Agra, or Delhi.'
+          'Check out after breakfast and visit Gokul’s Chaurasi Khamba, Nand Bhawan, and the soft sands of Raman Reti along the Yamuna. Proceed for drop-off at Mathura Junction, Agra, or Delhi by evening. Meals: Breakfast.'
       }
     ]
   },
@@ -374,18 +401,18 @@ export const packages = [
     duration: '3 Nights / 4 Days',
     nights: 3,
     days: 4,
-    startingPrice: 13500,
+    startingPrice: 13650,
     originalPrice: 15800,
     illustrativeRating: 4.9,
     illustrativeReviews: 112,
     featured: true,
     route: 'Jammu – Katra – Mata Vaishno Devi Bhawan – Bhairavnath – Jammu',
     image:
-      'https://images.pexels.com/photos/35672518/pexels-photo-35672518/free-photo-of-winter-wonderland-in-gulmarg-s-snowy-landscape.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/35058440/pexels-photo-35058440.jpeg?auto=compress&cs=tinysrgb&w=1200',
     gallery: [
-      'https://images.pexels.com/photos/35672518/pexels-photo-35672518/free-photo-of-winter-wonderland-in-gulmarg-s-snowy-landscape.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/12224042/pexels-photo-12224042.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/38811718/pexels-photo-38811718/free-photo-of-kunjapoori-temple-in-narendra-nagar-uttarakhand.jpeg?auto=compress&cs=tinysrgb&w=1200'
+      'https://images.pexels.com/photos/35058440/pexels-photo-35058440.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/18453479/pexels-photo-18453479.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/12224042/pexels-photo-12224042.jpeg?auto=compress&cs=tinysrgb&w=1200'
     ],
     shortDescription:
       'Answer the divine call of Maa Vaishno Devi in the Trikuta Hills with seamless Katra hospitality, RFID card assistance, and Bhairavnath visit.',
@@ -418,7 +445,10 @@ export const packages = [
     hotelDetails: [
       {
         city: 'Katra (3 Nights)',
-        stay: 'Trikuta Foothills Comfort Hotel / Equivalent'
+        stay: 'Hotel Trikuta Heritage / Hotel Asia Vaishno Devi (3-Star) or Equivalent',
+        roomType: 'Deluxe AC/Heated Room • Complimentary Drop to Banganga',
+        meals: 'Breakfast & Pure Vegetarian Dinner',
+        proximity: '~1.2 km from Banganga Yatra Checkpost'
       }
     ],
     transportDetails:
@@ -428,34 +458,34 @@ export const packages = [
       'Leather belts, cameras, and electronics are restricted near the main sanctum; use official Shrine Board lockers.'
     ],
     priceBreakdown: [
-      { label: 'Katra Stay & Meals (3 Nights)', amount: 9600 },
-      { label: 'Jammu–Katra Transfers & Coordination', amount: 3900 },
-      { label: 'GST (5% Illustrative)', amount: 675 }
+      { label: 'Katra Stay & Meals (3 Nights)', amount: 9200 },
+      { label: 'Jammu–Katra AC Transfers & Coordination', amount: 3800 },
+      { label: 'GST (5% Included)', amount: 650 }
     ],
     itinerary: [
       {
         day: 1,
-        title: 'Arrival in Jammu – Transfer to Katra',
+        title: 'Arrival in Jammu – Transfer to Katra & RFID Card Assistance (~50 km / 1.5 hrs)',
         description:
-          'Meet our representative at Jammu Airport/Station and drive 50 km to Katra. Check in, collect or verify your Shrine Board RFID Yatra card, and rest before the climb.'
+          'Meet our driver at Jammu Airport (IXJ), Jammu Tawi Station, or Katra Railway Station (SVDK) and check in at your Katra hotel. Our coordinator guides you to collect/verify your mandatory Shrine Board RFID Yatra Card, followed by an early dinner and rest. Meals: Dinner.'
       },
       {
         day: 2,
-        title: 'Trek to Mata Vaishno Devi Bhawan & Bhairavnath',
+        title: 'Trikuta Hill Trek – Mata Vaishno Devi Bhawan & Bhairavnath (~24 km round trek)',
         description:
-          'Early morning drop at Banganga. Ascend the 12 km scenic Trikuta trail via Charan Paduka and Ardhkuwari to Bhawan. Perform holy cave darshan, visit Bhairavnath Temple, and begin return descent.'
+          'Early morning hotel drop at Banganga / Tarakote Marg checkpost. Ascend the illuminated 12 km paved trail via Charan Paduka and Ardhkuwari to Bhawan. Deposit electronics in official lockers, perform holy cave darshan of Maa Vaishno Devi, proceed to Bhairavnath Temple (walk or Shrine Board ropeway), and descend to Katra by night. Meals: Breakfast & Dinner.'
       },
       {
         day: 3,
-        title: 'Rest & Local Katra / Nau Devi Sightseeing',
+        title: 'Recovery Rest & Nau Devi / Baba Dhansar Excursion',
         description:
-          'Relax after the sacred trek with a leisurely breakfast. Afternoon excursion to Nau Devi Cave Temple or Baba Dhansar waterfall.'
+          'Sleep in comfortably after the trek and enjoy a warm breakfast. In the afternoon, take an easy excursion to the serene Nau Devi Cave Shrine and the natural cascades at Baba Dhansar (~17 km), returning to Katra Bazaar for dry-fruit prasad shopping. Meals: Breakfast & Dinner.'
       },
       {
         day: 4,
-        title: 'Katra to Jammu – Raghunath Temple & Departure',
+        title: 'Katra to Jammu – Raghunath Temple & Departure (~50 km / 1.5 hrs)',
         description:
-          'Drive back to Jammu, stop for darshan at the famed Raghunath Temple if flight/train timings permit, and transfer to Jammu Airport/Railway Station.'
+          'Check out after breakfast and drive back to Jammu. Subject to your departure timing, stop for darshan at the historic Raghunath Temple complex before drop-off at Jammu Airport or Railway Station. Meals: Breakfast.'
       }
     ]
   },
@@ -467,18 +497,18 @@ export const packages = [
     duration: '2 Nights / 3 Days',
     nights: 2,
     days: 3,
-    startingPrice: 11400,
+    startingPrice: 11550,
     originalPrice: 13200,
     illustrativeRating: 4.9,
     illustrativeReviews: 105,
     featured: true,
     route: 'Tirupati – Tirumala Hills – Tiruchanur – Srikalahasti / Kapila Theertham',
     image:
-      'https://images.pexels.com/photos/38122489/pexels-photo-38122489/free-photo-of-vibrant-architectural-detail-of-hindu-temple-gopuram.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/10557476/pexels-photo-10557476.jpeg?auto=compress&cs=tinysrgb&w=1200',
     gallery: [
-      'https://images.pexels.com/photos/38122489/pexels-photo-38122489/free-photo-of-vibrant-architectural-detail-of-hindu-temple-gopuram.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/5690494/pexels-photo-5690494.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/32654427/pexels-photo-32654427/free-photo-of-rameswaram-temple-tower-against-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1200'
+      'https://images.pexels.com/photos/10557476/pexels-photo-10557476.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/16708688/pexels-photo-16708688.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/38122489/pexels-photo-38122489/free-photo-of-vibrant-architectural-detail-of-hindu-temple-gopuram.jpeg?auto=compress&cs=tinysrgb&w=1200'
     ],
     shortDescription:
       'Seek the blessings of Lord Venkateswara atop the sacred Seven Hills of Tirumala along with Padmavathi Ammavari and local shrines.',
@@ -510,7 +540,10 @@ export const packages = [
     hotelDetails: [
       {
         city: 'Tirupati (2 Nights)',
-        stay: 'Tirumala Foothills Residency / 3-Star Hotel'
+        stay: 'Hotel Bliss / Minerva Grand Tirupati (3-Star) or Equivalent',
+        roomType: 'Executive AC Room • Lift & South Indian Veg Dining',
+        meals: 'South Indian Breakfast & Sattvic Dinner',
+        proximity: '~2 km from Tirupati Railway Station & Alipiri Gate'
       }
     ],
     transportDetails:
@@ -520,28 +553,28 @@ export const packages = [
       'Special Entry Darshan tickets are released months in advance on the official TTD portal—book early.'
     ],
     priceBreakdown: [
-      { label: 'Tirupati Stay & Meals (2 Nights)', amount: 7800 },
-      { label: 'Transfers & Ghat Coordination', amount: 3600 },
-      { label: 'GST (5% Illustrative)', amount: 570 }
+      { label: 'Tirupati Stay & South Indian Meals (2 Nights)', amount: 7600 },
+      { label: 'AC Transfers & Tirumala Ghat Transit', amount: 3400 },
+      { label: 'GST (5% Included)', amount: 550 }
     ],
     itinerary: [
       {
         day: 1,
         title: 'Arrival in Tirupati – Padmavathi Ammavari & Kapila Theertham',
         description:
-          'Arrive at Tirupati Airport or Railway Station / Renigunta. Check in and visit Sri Padmavathi Ammavari Temple in Tiruchanur, Govindaraja Swamy Temple, and Kapila Theertham.'
+          'Arrive at Tirupati Airport (TIR) / Tirupati Station (TPTY) / Renigunta and check in to your hotel. Afternoon circuit covering Sri Padmavathi Ammavari Temple at Tiruchanur (~5 km), Sri Govindaraja Swamy Temple, and the tranquil waterfall shrine at Kapila Theertham. Meals: Dinner.'
       },
       {
         day: 2,
-        title: 'Tirumala Sri Venkateswara Swamy Darshan',
+        title: 'Tirumala Seven Hills – Sri Venkateswara Swamy Darshan',
         description:
-          'Early ascent up the scenic Tirumala ghat road. Visit Swami Pushkarini, Varaha Swamy Temple, and enter your scheduled TTD darshan queue for Lord Venkateswara. Collect Tirupati Laddu prasad and visit Akasa Ganga & Papavinasam.'
+          'Early morning ascent along the 22 km winding Tirumala ghat road. Visit Swami Pushkarini and Sri Varaha Swamy Temple before entering your scheduled TTD darshan queue (traditional dress mandatory). After Lord Balaji darshan, collect Srivari Laddu prasad and visit Akasa Ganga, Papavinasam, and Silathoranam rock arch before descending to Tirupati. Meals: Breakfast & Dinner.'
       },
       {
         day: 3,
-        title: 'Sri Kalahasti / Chandragiri & Departure',
+        title: 'Sri Kalahasti Temple Excursion & Departure (~38 km)',
         description:
-          'Morning visit to Srikalahasti Temple (time permitting) or local heritage bazaar before transfer to Tirupati Airport/Station for departure.'
+          'After breakfast, drive to the famous Vayu Linga shrine at Srikalahasti Temple (or visit ISKCON Tirupati if departing early). Return for transfer to Tirupati Airport or Railway Station for your onward journey. Meals: Breakfast.'
       }
     ]
   },
@@ -596,11 +629,17 @@ export const packages = [
     hotelDetails: [
       {
         city: 'Madurai (2 Nights)',
-        stay: 'Heritage Temple View Hotel / Equivalent'
+        stay: 'JC Residency / Astoria by Sparsa Madurai (3-Star) or Equivalent',
+        roomType: 'Deluxe AC Room • Veg Restaurant',
+        meals: 'South Indian Breakfast & Dinner',
+        proximity: '~3 km from Meenakshi Amman Temple'
       },
       {
         city: 'Rameswaram (2 Nights)',
-        stay: 'Island Pilgrim Retreat near East Gopuram / Equivalent'
+        stay: 'Daiwik Hotels Rameswaram / Hotel Ashoka (3-Star) or Equivalent',
+        roomType: 'Pilgrim Deluxe AC Room • Sattvic Kitchen',
+        meals: 'South Indian Breakfast & Sattvic Dinner',
+        proximity: '~1.5 km from Ramanathaswamy East Gopuram'
       }
     ],
     transportDetails:
@@ -610,40 +649,40 @@ export const packages = [
       'Traditional modest attire is recommended across Tamil Nadu temples; footwear and phones must be deposited outside.'
     ],
     priceBreakdown: [
-      { label: 'Hotels & Meals (4 Nights)', amount: 13200 },
-      { label: 'AC Intercity Travel & Guiding', amount: 5700 },
-      { label: 'GST (5% Illustrative)', amount: 945 }
+      { label: 'Hotels & Sattvic Meals (4 Nights)', amount: 12500 },
+      { label: 'AC Intercity Travel & Heritage Guiding', amount: 5500 },
+      { label: 'GST (5% Included)', amount: 900 }
     ],
     itinerary: [
       {
         day: 1,
         title: 'Arrival in Madurai – Meenakshi Amman Evening Darshan',
         description:
-          'Arrive at Madurai Airport or Junction, transfer to hotel, and proceed for evening darshan at the magnificent Meenakshi Sundareswarar Temple.'
+          'Arrive at Madurai Airport (IXM) or Madurai Junction and check in at your hotel. By 5:00 PM, visit the magnificent Meenakshi Sundareswarar Temple—exploring its 1,000-pillar hall, Golden Lotus Tank, and evening Palliyarai ceremonial procession. Meals: Dinner.'
       },
       {
         day: 2,
-        title: 'Madurai Heritage & Drive to Rameswaram via Pamban',
+        title: 'Madurai Heritage & Drive to Rameswaram via Pamban (~170 km / 3.5 hrs)',
         description:
-          'Morning visit to Thirumalai Nayakkar Mahal and Thirupparankundram Temple. Drive 170 km to Rameswaram Island crossing the iconic Pamban sea corridor.'
+          'Morning darshan at Thirupparankundram Murugan Temple and a visit to Thirumalai Nayakkar Mahal. After midday rest, drive to Rameswaram Island crossing the scenic Pamban Bridge over turquoise sea waters, checking in by evening. Meals: Breakfast & Dinner.'
       },
       {
         day: 3,
-        title: 'Agni Theertham, 22 Kunds & Ramanathaswamy Darshan',
+        title: 'Agni Theertham, 22 Kunds & Ramanathaswamy Jyotirlinga Darshan',
         description:
-          'Early morning holy dip at Agni Theertham followed by the 22 theertham wells and Jyotirlinga darshan inside Ramanathaswamy Temple’s famed pillared corridors. Afternoon visit to Ramar Padam & Panchamukhi Hanuman Temple.'
+          'Start at 6:00 AM with a sacred dip at Agni Theertham seafront, followed by the traditional 22-theertham holy bath and Jyotirlinga darshan inside Ramanathaswamy Temple’s famed carved corridors. Afternoon visits include Gandhamadhana Parvatham (Ramar Padam), Panchamukhi Hanuman Temple (floating stones), and APJ Abdul Kalam Memorial. Meals: Breakfast & Dinner.'
       },
       {
         day: 4,
-        title: 'Dhanushkodi Excursion & Return to Madurai',
+        title: 'Dhanushkodi Excursion & Return to Madurai (~190 km)',
         description:
-          'Visit Dhanushkodi’s Arichal Munai point where the Bay of Bengal meets the Indian Ocean, plus Kothandaramaswamy Temple and Kalam Memorial. Drive back to Madurai.'
+          'Drive down the dramatic sandbar road to Dhanushkodi and Arichal Munai (meeting point of Bay of Bengal & Indian Ocean), stopping at Kothandaramaswamy Temple. Afternoon return drive to Madurai for overnight stay and souvenir shopping. Meals: Breakfast & Dinner.'
       },
       {
         day: 5,
-        title: 'Koodal Azhagar Temple & Departure',
+        title: 'Koodal Azhagar Temple & Madurai Departure',
         description:
-          'Morning visit to Koodal Azhagar Perumal Temple and Gandhi Memorial Museum (time permitting), followed by airport/railway drop-off.'
+          'After breakfast, visit the ancient Koodal Azhagar Perumal Temple and Alagar Koyil / Gandhi Memorial Museum (schedule permitting), followed by Madurai Airport or Railway drop-off. Meals: Breakfast.'
       }
     ]
   }

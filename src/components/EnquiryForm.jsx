@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { CheckCircle2, Send, Info } from 'lucide-react';
 import { packages } from '../data/packages';
+import { heritageTours } from '../data/heritageTours';
 
 function normalizeIndianPhone(raw) {
   const digits = raw.replace(/\D/g, '');
@@ -25,10 +26,8 @@ export default function EnquiryForm({
     email: '',
     yatra: preselectedYatra || packages[0]?.title || '',
     travelDate: '',
-    persons: '2',
-    message: preselectedDateNote
-      ? `Interested in the ${preselectedDateNote} departure.`
-      : ''
+    persons: preselectedDateNote.includes('GROUP15') ? '6' : '2',
+    message: preselectedDateNote || ''
   });
 
   const [errors, setErrors] = useState({});
@@ -38,9 +37,8 @@ export default function EnquiryForm({
     setFormData((prev) => ({
       ...prev,
       yatra: preselectedYatra || prev.yatra,
-      message: preselectedDateNote
-        ? `Interested in the ${preselectedDateNote} departure.`
-        : prev.message
+      persons: preselectedDateNote.includes('GROUP15') ? '6' : prev.persons,
+      message: preselectedDateNote || prev.message
     }));
   }, [preselectedYatra, preselectedDateNote]);
 
@@ -204,17 +202,14 @@ export default function EnquiryForm({
             >
               {packages.map((pkg) => (
                 <option key={pkg.id} value={pkg.title}>
-                  {pkg.title} ({pkg.duration})
+                  {pkg.title} ({pkg.duration} – ₹{pkg.startingPrice.toLocaleString('en-IN')})
                 </option>
               ))}
-              <option value="Golden Triangle – Delhi, Agra, Jaipur">
-                Heritage: Golden Triangle (5N / 6D)
-              </option>
-              <option value="Rajasthan Royal Tour">Heritage: Rajasthan Royal Tour (6N / 7D)</option>
-              <option value="Khajuraho-Varanasi Heritage">
-                Heritage: Khajuraho–Varanasi (5N / 6D)
-              </option>
-              <option value="Hampi-Badami Heritage">Heritage: Hampi–Badami (4N / 5D)</option>
+              {heritageTours.map((tour) => (
+                <option key={tour.id} value={tour.title}>
+                  Heritage: {tour.title} ({tour.duration} – ₹{tour.startingPrice.toLocaleString('en-IN')})
+                </option>
+              ))}
               <option value="Custom Family Pilgrimage">Custom Family Pilgrimage</option>
             </select>
             {errors.yatra && <span className="form-error">{errors.yatra}</span>}

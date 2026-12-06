@@ -21,7 +21,7 @@ export const faqs = [
     id: 'faq-04',
     question: 'Can senior citizens join pilgrimage tours comfortably?',
     answer:
-      'Yes. Most plains and South India circuits (Varanasi–Ayodhya, Mathura–Vrindavan, Tirupati, Rameswaram–Madurai) involve minimal walking and AC vehicle transfers. For hilly shrines like Vaishno Devi or Kedarnath, senior citizens can plan official Shrine Board battery cars, ponies, palkis, or helicopter services well in advance and travel at a relaxed pace.'
+      'Yes. Plains and South India circuits (Varanasi–Ayodhya, Mathura–Vrindavan, Tirupati, Rameswaram–Madurai) involve minimal walking and AC vehicle transfers. For hilly shrines like Vaishno Devi or Kedarnath, senior citizens (60+) should obtain medical clearance and pre-plan official Shrine Board battery cars, ponies, palkis, or helicopter services. Eligible seniors can also view our illustrative Senior Citizen offer (SENIOR10) on the Offers page.'
   },
   {
     id: 'faq-05',
@@ -45,7 +45,7 @@ export const faqs = [
     id: 'faq-08',
     question: 'Can I customize my pilgrimage package for a family or private group?',
     answer:
-      'Yes. In addition to scheduled group departures, our itineraries can be tailored for private families, senior citizen groups, or temple-club yatras—adjusting hotel category, departure city, pace, and sightseeing stops. Submit an enquiry via our Contact page with your preferred dates and group size.'
+      'Yes. In addition to scheduled group departures, our itineraries can be tailored for private families, senior citizen groups, or temple-club yatras—adjusting hotel category, departure city, pace, and sightseeing stops. Private groups of 6 or more full-paying travelers are also eligible for our illustrative Group Booking offer (GROUP15).'
   },
   {
     id: 'faq-09',
@@ -69,6 +69,6 @@ export const faqs = [
     id: 'faq-12',
     question: 'How early should I plan and book my pilgrimage yatra?',
     answer:
-      'For peak Char Dham months (May–June), festival seasons (Shravan, Navratri, Kartik), or Tirupati Special Entry Darshan slots, planning 60 to 120 days ahead gives you the best hotel availability, smoother rail/flight fares, and timely temple portal slot access.'
+      'For peak Char Dham months (May–June), festival seasons (Shravan, Navratri, Kartik), or Tirupati Special Entry Darshan slots, planning 60 to 120 days ahead gives you the best hotel availability and timely temple portal slot access—and bookings confirmed 60+ days prior qualify for our illustrative Early Bird offer (EARLY12).'
   }
 ];

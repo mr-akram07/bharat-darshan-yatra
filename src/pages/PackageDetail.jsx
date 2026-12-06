@@ -230,24 +230,46 @@ export default function PackageDetail() {
                   >
                     <BedDouble size={17} /> Planned Hotel Categories (Illustrative)
                   </h4>
-                  <div style={{ display: 'grid', gap: '0.5rem' }}>
+                  <div style={{ display: 'grid', gap: '0.65rem' }}>
                     {pkg.hotelDetails.map((h) => (
                       <div
                         key={h.city}
                         style={{
-                          display: 'flex',
-                          justifyContent: 'space-between',
-                          flexWrap: 'wrap',
-                          gap: '0.5rem',
                           backgroundColor: '#FFF8EC',
-                          padding: '0.6rem 0.9rem',
-                          borderRadius: '8px',
+                          padding: '0.85rem 1rem',
+                          borderRadius: '10px',
                           border: '1px solid #E5D6BF',
-                          fontSize: '0.88rem'
+                          fontSize: '0.88rem',
+                          display: 'grid',
+                          gap: '0.25rem'
                         }}
                       >
-                        <strong>{h.city}</strong>
-                        <span style={{ color: '#5C4B3B' }}>{h.stay}</span>
+                        <div
+                          style={{
+                            display: 'flex',
+                            justifyContent: 'space-between',
+                            flexWrap: 'wrap',
+                            gap: '0.5rem'
+                          }}
+                        >
+                          <strong style={{ color: '#641E16' }}>{h.city}</strong>
+                          <span style={{ fontWeight: 500, color: '#2B2118' }}>{h.stay}</span>
+                        </div>
+                        {(h.roomType || h.meals || h.proximity) && (
+                          <div
+                            style={{
+                              display: 'flex',
+                              flexWrap: 'wrap',
+                              gap: '0.45rem 1rem',
+                              fontSize: '0.8rem',
+                              color: '#5C4B3B'
+                            }}
+                          >
+                            {h.roomType && <span>• {h.roomType}</span>}
+                            {h.meals && <span>• Meals: {h.meals}</span>}
+                            {h.proximity && <span>• {h.proximity}</span>}
+                          </div>
+                        )}
                       </div>
                     ))}
                   </div>

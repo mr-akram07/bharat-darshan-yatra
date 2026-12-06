@@ -16,11 +16,15 @@ export default function Contact() {
   const couponParam = searchParams.get('coupon') || '';
 
   const prefilledNote = [
-    dateParam ? `Selected departure date: ${dateParam}` : '',
-    couponParam ? `Interested in promo code: ${couponParam}` : ''
+    dateParam ? `Enquiry for scheduled departure on ${dateParam}.` : '',
+    couponParam
+      ? `Applying promo code: ${couponParam}${
+          couponParam === 'GROUP15' ? ' (group of 6+ travelers).' : '.'
+        }`
+      : ''
   ]
     .filter(Boolean)
-    .join(' | ');
+    .join(' ');
 
   return (
     <>

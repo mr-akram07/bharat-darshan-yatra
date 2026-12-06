@@ -76,7 +76,7 @@ export default function SearchFilter({
   return (
     <div className="filter-panel">
       <div className="filter-grid">
-        <div className="field-group">
+        <div className="field-group filter-search-field">
           <label htmlFor="pkg-search" className="field-label">
             <Search size={14} /> Search Package
           </label>
@@ -84,7 +84,7 @@ export default function SearchFilter({
             id="pkg-search"
             type="search"
             className="field-control"
-            placeholder="e.g., Char Dham, Varanasi, Tirupati..."
+            placeholder="Search by package name or temple (e.g., Char Dham, Ayodhya, Tirupati)..."
             value={searchQuery}
             onChange={(e) => onSearchQueryChange?.(e.target.value)}
           />
@@ -146,12 +146,12 @@ export default function SearchFilter({
 
         <button
           type="button"
-          className="btn btn-outline-maroon"
+          className="btn btn-outline-maroon filter-clear-btn"
           onClick={onClearFilters}
           title="Reset all filters"
         >
           <RotateCcw size={15} />
-          Clear
+          Clear Filters
         </button>
       </div>
     </div>

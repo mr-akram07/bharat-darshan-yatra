@@ -851,13 +851,21 @@ h5 {
 
 .filter-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1fr auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
   align-items: end;
 }
 
+.filter-search-field {
+  grid-column: span 2;
+}
+
+.filter-clear-btn {
+  width: 100%;
+}
+
 .filter-grid.departures-filter-grid {
-  grid-template-columns: 1.3fr 1fr 1fr auto;
+  grid-template-columns: 1.5fr 1fr 1fr auto;
 }
 
 .enquiry-form-grid {
@@ -874,6 +882,7 @@ h5 {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
+  min-width: 0;
 }
 
 .field-label {
@@ -890,12 +899,12 @@ h5 {
 .field-control {
   width: 100%;
   min-height: 44px;
-  padding: 0.6rem 0.85rem;
+  padding: 0.58rem 0.8rem;
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--beige-border);
   background-color: var(--cream);
   color: var(--brown);
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   transition: border-color var(--transition), box-shadow var(--transition);
 }
 
@@ -914,7 +923,10 @@ textarea.field-control {
 @media (max-width: 992px) {
   .filter-grid,
   .filter-grid.departures-filter-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .filter-search-field {
+    grid-column: 1 / -1;
   }
 }
 
@@ -926,6 +938,9 @@ textarea.field-control {
   .filter-grid.departures-filter-grid,
   .enquiry-form-grid {
     grid-template-columns: 1fr;
+  }
+  .filter-search-field {
+    grid-column: auto;
   }
 }
 

@@ -16,10 +16,10 @@ const offersData = [
     summary:
       'Designed for respected senior yatris aged 60 and above, honoring comfort-paced itineraries and assisted darshan guidance.',
     terms: [
-      'Applicable for travelers aged 60+ years with valid government age proof.',
-      'Valid on twin/triple sharing package base tariffs across all 6 pilgrimage circuits.',
-      'Cannot be combined with other promotional coupon codes.',
-      'Illustrative demo offer subject to availability and company confirmation.'
+      'Applicable for travelers aged 60+ years with valid government photo ID & age proof.',
+      'Valid on base tariffs across all 6 pilgrimage circuits and all 4 heritage tours (excludes flights, rail, and helicopter tickets).',
+      'Senior yatris joining high-altitude Himalayan circuits (Char Dham / Kedarnath) must follow Yatri Guide medical clearance & acclimatization guidelines.',
+      'Cannot be combined with other promotional coupon codes; illustrative demo offer subject to company confirmation.'
     ]
   },
   {
@@ -33,9 +33,9 @@ const offersData = [
       'Gather extended family, temple mandals, or community groups of six or more yatris to unlock dedicated savings and group coordination.',
     terms: [
       'Minimum 6 full-paying persons traveling together on the same itinerary and dates.',
-      'Applies to custom private vehicles as well as scheduled group departure batches.',
-      'Advance deposit schedules apply as per final group confirmation.',
-      'Illustrative demo offer subject to company confirmation.'
+      'Valid for both customized private family groups and scheduled group departure batches.',
+      'Applies to standard package base tariffs (includes twin/triple stay + daily breakfast & dinner; excludes lunches and temple passes).',
+      'Cannot be combined with other offers; illustrative demo offer subject to company confirmation.'
     ]
   },
   {
@@ -43,17 +43,17 @@ const offersData = [
     badge: '12% OFF',
     title: 'Early Bird Booking',
     coupon: 'EARLY12',
-    validity: 'Limited-window advance booking special • Target: 31 Mar 2027',
+    validity: 'Advance bookings 60+ days prior • Target: 31 Mar 2027',
     icon: Tag,
     hasCountdown: true,
     countdownTarget: '2027-03-31T23:59:59+05:30',
     summary:
-      'Plan your 2027 Char Dham or South India temple yatra early to secure preferred hotels, smoother travel fares, and advance savings.',
+      'Plan your 2027 pilgrimage or heritage tour 60 to 120 days ahead to secure preferred hotels, timely darshan portal slots, and advance savings.',
     terms: [
-      'Applicable on eligible advance bookings confirmed at least 60 days prior to departure.',
-      'Valid across Char Dham, Varanasi–Ayodhya, Rameswaram–Madurai, and Heritage Tours.',
-      'Excludes helicopter tickets and government darshan pass charges.',
-      'Illustrative demo offer subject to seasonal availability and office confirmation.'
+      'Applicable on advance bookings confirmed at least 60 days prior to departure (ideal 60–120 days ahead per our Yatri Guide).',
+      'Valid across all 6 pilgrimage packages and all 4 heritage tours.',
+      'Excludes Char Dham helicopter tickets, pony/palki charges, and official temple darshan pass fees (TTD/Sugam/Shrine Board).',
+      'Cannot be combined with other offers; illustrative demo offer subject to seasonal availability and office confirmation.'
     ]
   }
 ];
@@ -118,7 +118,15 @@ export default function Offers() {
             <div>
               <strong>Illustrative Demonstration Offers:</strong> All coupon codes, percentage
               discounts, validity dates, and countdown timers below are illustrative demonstration
-              offers and are subject to direct company confirmation before booking.
+              offers subject to direct company confirmation. Before booking high-altitude yatras,
+              please review our{' '}
+              <Link
+                to="/yatri-guide"
+                style={{ color: '#641E16', fontWeight: 600, textDecoration: 'underline' }}
+              >
+                Yatri Safety Guide &amp; FAQs
+              </Link>
+              .
             </div>
           </div>
 

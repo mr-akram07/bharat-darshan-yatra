@@ -4,6 +4,18 @@ export const heritageTours = [
     title: 'Golden Triangle – Delhi, Agra, Jaipur',
     duration: '5 Nights / 6 Days',
     region: 'North India Royal Circuit',
+    startingPrice: 22050,
+    originalPrice: 25500,
+    inclusions: [
+      '5 nights in 3-star / heritage-style hotels with breakfast & dinner',
+      'AC private vehicle (Delhi – Agra – Fatehpur Sikri – Jaipur – Delhi)',
+      'Authorized English/Hindi heritage guide at Taj Mahal & Amber Fort'
+    ],
+    priceBreakdown: [
+      { label: 'Hotels & Meals (5 Nights)', amount: 14000 },
+      { label: 'AC Intercity Transfers & Heritage Guide', amount: 7000 },
+      { label: 'GST (5% Included)', amount: 1050 }
+    ],
     image:
       'https://images.pexels.com/photos/38088362/pexels-photo-38088362/free-photo-of-iconic-view-of-the-taj-mahal-through-an-archway.jpeg?auto=compress&cs=tinysrgb&w=1200',
     historicalBackground:
@@ -28,8 +40,8 @@ export const heritageTours = [
         caption: 'Hawa Mahal Facade, Jaipur'
       },
       {
-        src: 'https://images.pexels.com/photos/19927021/pexels-photo-19927021/free-photo-of-statue-in-india-gate-at-night.jpeg?auto=compress&cs=tinysrgb&w=1200',
-        caption: 'India Gate Heritage Boulevard, New Delhi'
+        src: 'https://images.pexels.com/photos/14094276/pexels-photo-14094276.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        caption: 'Red Fort (Lal Qila), New Delhi'
       }
     ]
   },
@@ -38,8 +50,20 @@ export const heritageTours = [
     title: 'Rajasthan Royal Tour',
     duration: '6 Nights / 7 Days',
     region: 'Jaipur – Jodhpur – Udaipur',
+    startingPrice: 28350,
+    originalPrice: 32500,
+    inclusions: [
+      '6 nights in heritage-theme 3-star hotels across Jaipur, Jodhpur & Udaipur',
+      'Daily breakfast & traditional Rajasthani vegetarian dinner',
+      'AC SUV/Coach transfers, Lake Pichola shared boat ride & fort sightseeing'
+    ],
+    priceBreakdown: [
+      { label: 'Heritage Hotels & Meals (6 Nights)', amount: 18500 },
+      { label: 'AC Intercity Transfers & Sightseeing', amount: 8500 },
+      { label: 'GST (5% Included)', amount: 1350 }
+    ],
     image:
-      'https://images.pexels.com/photos/33779661/pexels-photo-33779661/free-photo-of-ornate-indian-palace-with-intricate-architecture.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/39605923/pexels-photo-39605923/free-photo-of-historic-amer-fort-in-jaipur-india.jpeg?auto=compress&cs=tinysrgb&w=1200',
     historicalBackground:
       'Step into the fabled kingdoms of Mewar, Marwar, and Amer across Rajasthan’s royal cities. Featuring lakeside marble palaces in Udaipur, towering hilltop citadels in Jodhpur, and intricately latticed havelis in Jaipur, this journey celebrates Rajput valor, royal patronage of temple art, and vibrant desert hospitality.',
     monuments: [
@@ -54,16 +78,16 @@ export const heritageTours = [
       'Approx. ₹100 – ₹600 per palace/fort for Indian visitors depending on audio guides and museum wings (indicative only — confirm official Rajasthan Tourism & trust rates prior to entry).',
     gallery: [
       {
-        src: 'https://images.pexels.com/photos/17443849/pexels-photo-17443849/free-photo-of-facede-of-chandra-mahal-in-jaipur.jpeg?auto=compress&cs=tinysrgb&w=1200',
-        caption: 'Chandra Mahal Courtyard, Jaipur'
+        src: 'https://images.pexels.com/photos/39605923/pexels-photo-39605923/free-photo-of-historic-amer-fort-in-jaipur-india.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        caption: 'Amer Fort Hilltop Ramparts, Jaipur'
       },
       {
-        src: 'https://images.pexels.com/photos/37899524/pexels-photo-37899524.jpeg?auto=compress&cs=tinysrgb&w=1200',
-        caption: 'Pink City Sandstone Jharokhas'
+        src: 'https://images.pexels.com/photos/13045461/pexels-photo-13045461.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        caption: 'Mehrangarh Fort Citadel, Jodhpur'
       },
       {
-        src: 'https://images.pexels.com/photos/33779661/pexels-photo-33779661/free-photo-of-ornate-indian-palace-with-intricate-architecture.jpeg?auto=compress&cs=tinysrgb&w=1200',
-        caption: 'Royal Rajput Palace Arches'
+        src: 'https://images.pexels.com/photos/17397822/pexels-photo-17397822/free-photo-of-towers-of-the-city-palace-udaipur-india.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        caption: 'City Palace Architecture, Udaipur'
       }
     ]
   },
@@ -72,6 +96,18 @@ export const heritageTours = [
     title: 'Khajuraho-Varanasi Heritage',
     duration: '5 Nights / 6 Days',
     region: 'Madhya Pradesh & Uttar Pradesh',
+    startingPrice: 21000,
+    originalPrice: 24200,
+    inclusions: [
+      '5 nights accommodation (2N Khajuraho, 3N Varanasi) with breakfast & dinner',
+      'AC highway transfers, morning Ganga boat ride & Sarnath excursion',
+      'Local ASI-certified heritage guide at Western Group of Temples'
+    ],
+    priceBreakdown: [
+      { label: 'Hotels & Sattvic Meals (5 Nights)', amount: 13500 },
+      { label: 'AC Transfers, Boat Ride & Heritage Guide', amount: 6500 },
+      { label: 'GST (5% Included)', amount: 1000 }
+    ],
     image:
       'https://images.pexels.com/photos/29517659/pexels-photo-29517659/free-photo-of-khajuraho-temple-with-lush-greenery-at-daytime.jpeg?auto=compress&cs=tinysrgb&w=1200',
     historicalBackground:
@@ -106,6 +142,18 @@ export const heritageTours = [
     title: 'Hampi-Badami Heritage',
     duration: '4 Nights / 5 Days',
     region: 'Karnataka Deccan Circuit',
+    startingPrice: 17850,
+    originalPrice: 20500,
+    inclusions: [
+      '4 nights accommodation (2N Hampi/Hospet, 2N Badami) with breakfast & dinner',
+      'AC private transfers across Hampi, Aihole, Pattadakal & Badami Caves',
+      'Certified Vijayanagara & Chalukyan architecture guide'
+    ],
+    priceBreakdown: [
+      { label: 'Hotels & South Indian Meals (4 Nights)', amount: 11200 },
+      { label: 'AC Transfers & Heritage Guide', amount: 5800 },
+      { label: 'GST (5% Included)', amount: 850 }
+    ],
     image:
       'https://images.pexels.com/photos/35716646/pexels-photo-35716646/free-photo-of-stone-chariot-at-hampi-iconic-indian-landmark.jpeg?auto=compress&cs=tinysrgb&w=1200',
     historicalBackground:
@@ -130,8 +178,8 @@ export const heritageTours = [
         caption: 'Pillared Mandapa at Hampi'
       },
       {
-        src: 'https://images.pexels.com/photos/36392913/pexels-photo-36392913/free-photo-of-konark-sun-temple-with-visitors-in-odisha.jpeg?auto=compress&cs=tinysrgb&w=1200',
-        caption: 'Classical Carved Temple Architecture'
+        src: 'https://images.pexels.com/photos/32089411/pexels-photo-32089411/free-photo-of-scenic-view-of-badami-temples-in-karnataka-india.jpeg?auto=compress&cs=tinysrgb&w=1200',
+        caption: 'Badami Rock-Cut Temples, Karnataka'
       }
     ]
   }

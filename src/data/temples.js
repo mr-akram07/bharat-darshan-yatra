@@ -59,7 +59,7 @@ export const temples = [
     shortName: 'Vaishno Devi',
     location: 'Trikuta Hills, Katra, Jammu & Kashmir',
     image:
-      'https://images.pexels.com/photos/35672518/pexels-photo-35672518/free-photo-of-winter-wonderland-in-gulmarg-s-snowy-landscape.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/35058440/pexels-photo-35058440.jpeg?auto=compress&cs=tinysrgb&w=1200',
     darshanTimings:
       'The shrine generally remains open 24 hours a day except during morning and evening Aarti intervals. Please verify live yatra status and darshan windows with the official Shrine Board before travel.',
     aartiTimings:
@@ -86,7 +86,7 @@ export const temples = [
     shortName: 'Tirupati Balaji',
     location: 'Tirumala, Tirupati, Andhra Pradesh',
     image:
-      'https://images.pexels.com/photos/38122489/pexels-photo-38122489/free-photo-of-vibrant-architectural-detail-of-hindu-temple-gopuram.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/10557476/pexels-photo-10557476.jpeg?auto=compress&cs=tinysrgb&w=1200',
     darshanTimings:
       'Darshan runs across scheduled slots from pre-dawn Suprabhatam until late night Ekanta Seva, governed strictly by Tirumala Tirupati Devasthanams (TTD) queues. Please verify current slot timings with the official temple authority before travel.',
     aartiTimings:
@@ -167,7 +167,7 @@ export const temples = [
     shortName: 'Yamunotri',
     location: 'Uttarkashi District, Uttarakhand (3,293 m)',
     image:
-      'https://images.pexels.com/photos/38811718/pexels-photo-38811718/free-photo-of-kunjapoori-temple-in-narendra-nagar-uttarakhand.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/29375777/pexels-photo-29375777/free-photo-of-picturesque-himalayan-village-by-riverside.jpeg?auto=compress&cs=tinysrgb&w=1200',
     darshanTimings:
       'Seasonal shrine generally open from Akshay Tritiya (April/May) until Bhai Dooj (October/November), typically in morning and afternoon-evening darshan windows. Please verify exact seasonal dates and timings with the official temple authority before travel.',
     aartiTimings:
@@ -194,7 +194,7 @@ export const temples = [
     shortName: 'Gangotri',
     location: 'Uttarkashi District, Uttarakhand (3,100 m)',
     image:
-      'https://images.pexels.com/photos/19041828/pexels-photo-19041828/free-photo-of-village-by-river.jpeg?auto=compress&cs=tinysrgb&w=1200',
+      'https://images.pexels.com/photos/12990547/pexels-photo-12990547.jpeg?auto=compress&cs=tinysrgb&w=1200',
     darshanTimings:
       'Seasonal shrine typically open from Akshay Tritiya (April/May) to Diwali (October/November), generally morning (~6:15 AM – 2:00 PM) and afternoon-evening (~3:00 PM – 9:30 PM). Please verify exact seasonal timings with the official temple authority before travel.',
     aartiTimings:

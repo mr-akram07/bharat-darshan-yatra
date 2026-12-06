@@ -1,7 +1,7 @@
 export const testimonials = [
   {
     id: 'test-01',
-    name: 'Raghavendra & Savitri Sharma',
+    name: 'Savitri Sharma',
     city: 'Lucknow, UP',
     yatraName: 'Char Dham Yatra (12 Days)',
     rating: 5,
@@ -45,7 +45,7 @@ export const testimonials = [
   },
   {
     id: 'test-05',
-    name: 'Kalyani & Prakash Rao',
+    name: 'Kalyani Rao',
     city: 'Hyderabad, Telangana',
     yatraName: 'Tirupati Balaji Darshan (3 Days)',
     rating: 4,
