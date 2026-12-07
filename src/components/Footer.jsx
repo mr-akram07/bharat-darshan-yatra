@@ -90,7 +90,7 @@ export default function Footer() {
                 <span>Mon – Sat, 9:00 AM – 6:00 PM</span>
               </li>
             </ul>
-            <div style={{ display: 'flex', gap: '0.75rem', marginTop: '1rem', flexWrap: 'wrap' }}>
+            <div className="footer-cta-row" style={{ display: 'flex', gap: '0.75rem', marginTop: '1rem', flexWrap: 'wrap' }}>
               <Link to="/offers" className="btn btn-primary btn-sm">View Offers</Link>
               <Link to="/contact" className="btn btn-outline-light btn-sm">Enquire Now</Link>
             </div>

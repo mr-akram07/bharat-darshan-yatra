@@ -223,10 +223,10 @@ export default function HeritageTours() {
                     </div>
                   </div>
 
-                  <div style={{ display: 'flex', gap: '0.85rem', flexWrap: 'wrap' }}>
+                  <div className="heritage-actions">
                     <Link
                       to={`/heritage-tours/${tour.id}`}
-                      className="btn btn-primary"
+                      className="btn btn-primary heritage-actions-primary"
                     >
                       Explore Tour
                       <ArrowRight size={16} />

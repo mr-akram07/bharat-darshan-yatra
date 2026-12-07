@@ -153,7 +153,7 @@ export default function Home() {
                 ghats of Kashi and the towering gopurams of Madurai and Tirumala, every route is
                 paced around authentic temple rhythms, sattvic nourishment, and restful stays.
               </p>
-              <div style={{ display: 'flex', gap: '0.85rem', flexWrap: 'wrap' }}>
+              <div className="responsive-btn-group">
                 <Link to="/about" className="btn btn-maroon">
                   Our Story &amp; Values
                 </Link>
@@ -343,7 +343,7 @@ export default function Home() {
             Planning a Char Dham pilgrimage for elders, a family Kashi–Ayodhya yatra, or a cultural
             heritage tour? Share your preferred dates and receive a tailored itinerary plan.
           </p>
-          <div style={{ display: 'flex', justifyContent: 'center', gap: '1rem', flexWrap: 'wrap' }}>
+          <div className="responsive-btn-group center">
             <Link to="/contact" className="btn btn-primary">
               Plan Your Yatra Now
             </Link>
