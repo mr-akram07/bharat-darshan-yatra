@@ -6,6 +6,7 @@ import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
 import YatraPackages from './pages/YatraPackages';
 import HeritageTours from './pages/HeritageTours';
+import HeritageTourDetail from './pages/HeritageTourDetail';
 import Departures from './pages/Departures';
 import PackageDetail from './pages/PackageDetail';
 import TempleInfo from './pages/TempleInfo';
@@ -27,6 +28,7 @@ export default function App() {
             <Route path="/" element={<Home />} />
             <Route path="/yatra-packages" element={<YatraPackages />} />
             <Route path="/heritage-tours" element={<HeritageTours />} />
+            <Route path="/heritage-tours/:id" element={<HeritageTourDetail />} />
             <Route path="/departures" element={<Departures />} />
             <Route path="/package/:id" element={<PackageDetail />} />
             <Route path="/temple-info" element={<TempleInfo />} />

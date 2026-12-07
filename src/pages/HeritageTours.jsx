@@ -225,10 +225,10 @@ export default function HeritageTours() {
 
                   <div style={{ display: 'flex', gap: '0.85rem', flexWrap: 'wrap' }}>
                     <Link
-                      to={`/contact?yatra=${encodeURIComponent(tour.title)}`}
+                      to={`/heritage-tours/${tour.id}`}
                       className="btn btn-primary"
                     >
-                      Explore Tour &amp; Enquire
+                      Explore Tour
                       <ArrowRight size={16} />
                     </Link>
                     <button
@@ -238,6 +238,12 @@ export default function HeritageTours() {
                     >
                       View Gallery ({tour.gallery.length})
                     </button>
+                    <Link
+                      to={`/contact?yatra=${encodeURIComponent(tour.title)}`}
+                      className="btn btn-outline-maroon"
+                    >
+                      Quick Enquire
+                    </Link>
                   </div>
                 </div>
               </article>
