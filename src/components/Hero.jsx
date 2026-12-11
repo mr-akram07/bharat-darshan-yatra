@@ -46,101 +46,111 @@ export default function Hero({
       onMouseEnter={() => hasCarousel && setIsPaused(true)}
       onMouseLeave={() => hasCarousel && setIsPaused(false)}
     >
-      {hasCarousel ? (
-        <div className="hero-carousel-track" aria-hidden="true">
-          {slides.map((slide, idx) => (
-            <div
-              key={slide.image}
-              className={`hero-slide ${idx === activeIndex ? 'active' : ''}`}
-            >
-              <SafeImage
-                src={slide.image}
-                alt={slide.alt || slide.location}
-                className="hero-bg-img"
-                loading={idx === 0 ? 'eager' : 'lazy'}
-              />
-            </div>
-          ))}
-        </div>
-      ) : (
-        <SafeImage
-          src={image}
-          alt={imageAlt}
-          className="hero-bg-img"
-          loading="eager"
-        />
-      )}
-
-      <div className="hero-overlay" aria-hidden="true" />
-
-      <div className="container hero-content fade-up">
-        <div className="hero-top-meta">
-          {eyebrow && <span className="hero-eyebrow">{eyebrow}</span>}
-          {activeSlide?.location && (
-            <span className="hero-slide-badge" key={activeSlide.location}>
-              <MapPin size={13} aria-hidden="true" />
-              {activeSlide.location}
-            </span>
-          )}
-        </div>
-
-        <h1 className="hero-title">{title}</h1>
-        {subtitle && <p className="hero-subtitle">{subtitle}</p>}
-
-        {(primaryCta || secondaryCta) && (
-          <div className="hero-cta-group">
-            {primaryCta && (
-              <Link to={primaryCta.to} className="btn btn-primary">
-                {primaryCta.label}
-              </Link>
-            )}
-            {secondaryCta && (
-              <Link to={secondaryCta.to} className="btn btn-outline-light">
-                {secondaryCta.label}
-              </Link>
-            )}
-          </div>
-        )}
-
-        {children}
-
-        {hasCarousel && (
-          <div className="hero-carousel-controls">
-            <div className="hero-carousel-dots" role="tablist" aria-label="Destination slides">
+      <div className="hero-top-stage">
+        <div className="hero-media-wrapper">
+          {hasCarousel ? (
+            <div className="hero-carousel-track" aria-hidden="true">
               {slides.map((slide, idx) => (
-                <button
-                  key={slide.location || idx}
-                  type="button"
-                  role="tab"
-                  aria-selected={idx === activeIndex}
-                  aria-label={`Show slide ${idx + 1}: ${slide.location || 'Destination'}`}
-                  className={`hero-dot ${idx === activeIndex ? 'active' : ''}`}
-                  onClick={() => setActiveIndex(idx)}
-                />
+                <div
+                  key={slide.image}
+                  className={`hero-slide ${idx === activeIndex ? 'active' : ''}`}
+                >
+                  <SafeImage
+                    src={slide.image}
+                    alt={slide.alt || slide.location}
+                    className="hero-bg-img"
+                    loading={idx === 0 ? 'eager' : 'lazy'}
+                  />
+                </div>
               ))}
             </div>
+          ) : (
+            <SafeImage
+              src={image}
+              alt={imageAlt}
+              className="hero-bg-img"
+              loading="eager"
+            />
+          )}
 
-            <div className="hero-carousel-arrows">
-              <button
-                type="button"
-                className="hero-arrow-btn"
-                aria-label="Previous destination slide"
-                onClick={prevSlide}
-              >
-                <ChevronLeft size={18} />
-              </button>
-              <button
-                type="button"
-                className="hero-arrow-btn"
-                aria-label="Next destination slide"
-                onClick={nextSlide}
-              >
-                <ChevronRight size={18} />
-              </button>
-            </div>
+          <div className="hero-overlay" aria-hidden="true" />
+        </div>
+
+        <div className="container hero-stage-content fade-up">
+          <div className="hero-top-meta">
+            {eyebrow && <span className="hero-eyebrow">{eyebrow}</span>}
+            {activeSlide?.location && (
+              <span className="hero-slide-badge" key={activeSlide.location}>
+                <MapPin size={13} aria-hidden="true" />
+                {activeSlide.location}
+              </span>
+            )}
           </div>
-        )}
+
+          <h1 className="hero-title">{title}</h1>
+          {subtitle && <p className="hero-subtitle">{subtitle}</p>}
+
+          {hasCarousel && (
+            <div className="hero-carousel-controls">
+              <div className="hero-carousel-dots" role="tablist" aria-label="Destination slides">
+                {slides.map((slide, idx) => (
+                  <button
+                    key={slide.location || idx}
+                    type="button"
+                    role="tab"
+                    aria-selected={idx === activeIndex}
+                    aria-label={`Show slide ${idx + 1}: ${slide.location || 'Destination'}`}
+                    className={`hero-dot ${idx === activeIndex ? 'active' : ''}`}
+                    onClick={() => setActiveIndex(idx)}
+                  />
+                ))}
+              </div>
+
+              <div className="hero-carousel-arrows">
+                <button
+                  type="button"
+                  className="hero-arrow-btn"
+                  aria-label="Previous destination slide"
+                  onClick={prevSlide}
+                >
+                  <ChevronLeft size={18} />
+                </button>
+                <button
+                  type="button"
+                  className="hero-arrow-btn"
+                  aria-label="Next destination slide"
+                  onClick={nextSlide}
+                >
+                  <ChevronRight size={18} />
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
       </div>
+
+      {(primaryCta || secondaryCta || children) && (
+        <div className="hero-actions-panel">
+          <div className="container">
+            {(primaryCta || secondaryCta) && (
+              <div className="hero-cta-group">
+                {primaryCta && (
+                  <Link to={primaryCta.to} className="btn btn-primary">
+                    {primaryCta.label}
+                  </Link>
+                )}
+                {secondaryCta && (
+                  <Link to={secondaryCta.to} className="btn btn-outline-light">
+                    {secondaryCta.label}
+                  </Link>
+                )}
+              </div>
+            )}
+
+            {children}
+          </div>
+        </div>
+      )}
     </section>
   );
 }
