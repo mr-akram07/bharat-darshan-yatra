@@ -117,7 +117,6 @@ export default function Home() {
         slides={heroSlides}
         eyebrow="Bharat Darshan Yatra • Sacred Pilgrimage & Heritage"
         title="Experience the Divine. Discover Incredible India."
-        subtitle="Thoughtfully curated pilgrimage yatras, sacred temple circuits, and royal heritage journeys crafted for devotees, families, and senior travelers."
         primaryCta={{ to: '/yatra-packages', label: 'Explore Yatra Packages' }}
         secondaryCta={{ to: '/contact', label: 'Plan Your Journey' }}
       >
