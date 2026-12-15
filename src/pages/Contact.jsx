@@ -43,10 +43,11 @@ export default function Contact() {
             <AlertCircle size={18} style={{ color: '#D97706', flexShrink: 0, marginTop: '2px' }} />
             <div>
               <strong>Enquiry & Office Details Notice:</strong> Both the contact form and package
-              booking forms submit enquiries directly through Web3Forms without storing data in a
-              backend database or confirming automatic bookings. Sample office contact details shown
-              below are placeholder content and should be updated with verified company details
-              before commercial launch.
+              booking forms submit enquiries through Web3Forms (via{' '}
+              <code>VITE_WEB3FORMS_ACCESS_KEY</code>) without storing data in a backend database or
+              confirming automatic bookings. Sample office contact details shown below are
+              placeholder content and should be updated with verified company details before
+              commercial launch.
             </div>
           </div>
 
