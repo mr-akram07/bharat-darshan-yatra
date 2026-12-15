@@ -124,6 +124,19 @@
 
 ---
 
+## Environment Setup (Web3Forms)
+
+Both the Package/Heritage booking enquiry forms (`/package/:id`, `/heritage-tours/:id`) and the Contact form (`/contact`) submit enquiries via [Web3Forms](https://web3forms.com/).
+
+1. Copy `.env.example` to `.env`:
+   ```bash
+   cp .env.example .env
+   ```
+2. Replace `YOUR_WEB3FORMS_ACCESS_KEY` in `.env` with your Web3Forms access key (`VITE_WEB3FORMS_ACCESS_KEY`).
+3. When deploying to Vercel or Netlify, add `VITE_WEB3FORMS_ACCESS_KEY` in **Project Settings → Environment Variables** and redeploy.
+
+---
+
 ## Installation & Commands
 
 ```bash

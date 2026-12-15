@@ -1,7 +1,10 @@
 import { useState, useEffect } from 'react';
-import { CheckCircle2, Send, Info } from 'lucide-react';
+import { CheckCircle2, Send, Info, AlertCircle, Loader2 } from 'lucide-react';
 import { packages } from '../data/packages';
 import { heritageTours } from '../data/heritageTours';
+
+const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
+const WEB3FORMS_ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || '';
 
 function normalizeIndianPhone(raw) {
   const digits = raw.replace(/\D/g, '');
@@ -32,6 +35,9 @@ export default function EnquiryForm({
 
   const [errors, setErrors] = useState({});
   const [submittedRecord, setSubmittedRecord] = useState(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
+  const [botcheck, setBotcheck] = useState(false);
 
   useEffect(() => {
     setFormData((prev) => ({
@@ -88,22 +94,78 @@ export default function EnquiryForm({
     if (errors[name]) {
       setErrors((prev) => ({ ...prev, [name]: '' }));
     }
+    if (submitError) {
+      setSubmitError('');
+    }
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    setSubmitError('');
     if (!validate()) return;
 
-    setSubmittedRecord({ ...formData });
-    setFormData({
-      fullName: '',
-      phone: '',
-      email: '',
-      yatra: preselectedYatra || packages[0]?.title || '',
-      travelDate: '',
-      persons: '2',
-      message: ''
-    });
+    const accessKey = WEB3FORMS_ACCESS_KEY.trim();
+    if (!accessKey || accessKey === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+      setSubmitError(
+        'Web3Forms access key is not configured yet. Please add VITE_WEB3FORMS_ACCESS_KEY to your .env file (or Vercel Environment Variables) to send live enquiries.'
+      );
+      return;
+    }
+
+    const selectedYatra = formData.yatra || preselectedYatra || 'General Yatra Enquiry';
+    const formType = showYatraSelect ? 'Contact Enquiry Form' : 'Package Booking Form';
+
+    setIsSubmitting(true);
+    try {
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: accessKey,
+          subject: `New ${formType}: ${selectedYatra} — ${formData.fullName.trim()}`,
+          from_name: 'Bharat Darshan Yatra Website',
+          form_type: formType,
+          name: formData.fullName.trim(),
+          phone: formData.phone.trim(),
+          email: formData.email.trim(),
+          replyto: formData.email.trim(),
+          yatra: selectedYatra,
+          travel_date: formData.travelDate,
+          persons: String(formData.persons),
+          message: formData.message.trim() || 'No additional notes provided.',
+          botcheck
+        })
+      });
+
+      const result = await response.json();
+      if (!response.ok || !result.success) {
+        throw new Error(
+          result.message || 'Unable to submit enquiry via Web3Forms. Please try again.'
+        );
+      }
+
+      setSubmittedRecord({ ...formData, yatra: selectedYatra });
+      setFormData({
+        fullName: '',
+        phone: '',
+        email: '',
+        yatra: preselectedYatra || packages[0]?.title || '',
+        travelDate: '',
+        persons: '2',
+        message: ''
+      });
+      setBotcheck(false);
+    } catch (error) {
+      setSubmitError(
+        error?.message ||
+          'Network error while connecting to Web3Forms. Please check your connection and try again.'
+      );
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   if (submittedRecord) {
@@ -112,19 +174,19 @@ export default function EnquiryForm({
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.65rem' }}>
           <CheckCircle2 size={24} />
           <h4 style={{ color: '#166534', fontSize: '1.15rem' }}>
-            Enquiry Recorded (Demo Preview)
+            Enquiry Submitted Successfully
           </h4>
         </div>
         <p style={{ fontSize: '0.92rem', marginBottom: '0.75rem' }}>
           Thank you for your interest, <strong>{submittedRecord.fullName}</strong>! Your enquiry
           for <strong>{submittedRecord.yatra || preselectedYatra}</strong> ({submittedRecord.persons}{' '}
           {Number(submittedRecord.persons) === 1 ? 'person' : 'persons'}, preferred date:{' '}
-          {submittedRecord.travelDate}) has been recorded in this demo interface. Please contact
-          our office directly to confirm your travel plans.
+          {submittedRecord.travelDate}) has been sent via Web3Forms. Our yatra desk will review
+          your request and get back to you shortly.
         </p>
         <p style={{ fontSize: '0.82rem', marginBottom: '1rem', opacity: 0.9 }}>
-          Note: This is a static demo interface with no backend submission—no actual booking is
-          confirmed.
+          Note: Submitting an enquiry initiates our travel coordination process—no online payment or
+          automatic booking confirmation happens on this website.
         </p>
         <button
           type="button"
@@ -139,6 +201,22 @@ export default function EnquiryForm({
 
   return (
     <form onSubmit={handleSubmit} noValidate>
+      <input
+        type="checkbox"
+        name="botcheck"
+        checked={botcheck}
+        onChange={(e) => setBotcheck(e.target.checked)}
+        tabIndex={-1}
+        aria-hidden="true"
+        style={{ display: 'none' }}
+      />
+
+      {submitError && (
+        <div className="form-error-box" role="alert">
+          <AlertCircle size={18} style={{ flexShrink: 0, marginTop: '2px' }} />
+          <span>{submitError}</span>
+        </div>
+      )}
       <div className={`enquiry-form-grid ${compact ? 'compact' : ''}`}>
         <div className="field-group">
           <label htmlFor={`fullName-${compact ? 'c' : 'f'}`} className="field-label">
@@ -275,17 +353,19 @@ export default function EnquiryForm({
       >
         <Info size={14} style={{ flexShrink: 0, color: '#D97706' }} />
         <span>
-          Demo enquiry form only—no data is sent to a server and no booking is confirmed.
+          Enquiries are delivered securely via Web3Forms. No payment or automatic booking happens
+          here.
         </span>
       </p>
 
       <button
         type="submit"
         className="btn btn-primary"
+        disabled={isSubmitting}
         style={{ width: '100%', marginTop: '1rem' }}
       >
-        <Send size={16} />
-        Submit Yatra Enquiry
+        {isSubmitting ? <Loader2 size={16} className="spin-icon" /> : <Send size={16} />}
+        {isSubmitting ? 'Sending Enquiry...' : 'Submit Yatra Enquiry'}
       </button>
     </form>
   );

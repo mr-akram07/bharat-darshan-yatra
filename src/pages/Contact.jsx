@@ -34,7 +34,7 @@ export default function Contact() {
         imageAlt="Devotees gathered in front of Shri Badrinath Temple"
         eyebrow="Plan Your Sacred Journey"
         title="Booking Enquiry & Contact"
-        subtitle="Share your preferred yatra, travel month, and group size below. All contact details and form actions are part of a static demo."
+        subtitle="Share your preferred yatra, travel month, and group size below. Enquiries are sent via Web3Forms for follow-up."
       />
 
       <section className="section">
@@ -42,11 +42,12 @@ export default function Contact() {
           <div className="notice-banner">
             <AlertCircle size={18} style={{ color: '#D97706', flexShrink: 0, marginTop: '2px' }} />
             <div>
-              <strong>Static Demo Notice:</strong> This website runs entirely in the browser with no
-              backend server. Submitting the enquiry form validates and records your details
-              locally for demonstration only—no actual booking is confirmed. Contact details shown
-              below are placeholder content and must be replaced with verified company details
-              before publication.
+              <strong>Enquiry & Office Details Notice:</strong> Both the contact form and package
+              booking forms submit enquiries through Web3Forms (once configured via{' '}
+              <code>VITE_WEB3FORMS_ACCESS_KEY</code>) without storing data in a backend database or
+              confirming automatic bookings. Sample office contact details shown below are
+              placeholder content and should be updated with verified company details before
+              commercial launch.
             </div>
           </div>
 

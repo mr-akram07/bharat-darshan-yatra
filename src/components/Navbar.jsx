@@ -27,7 +27,8 @@ export default function Navbar() {
 
   const isPackagesMenuActive =
     packageDropdownLinks.some((item) => pathname === item.to) ||
-    pathname.startsWith('/package/');
+    pathname.startsWith('/package/') ||
+    pathname.startsWith('/heritage-tours');
 
   useEffect(() => {
     setMenuOpen(false);
@@ -109,40 +110,45 @@ export default function Navbar() {
               </button>
 
               <div className="nav-dropdown-menu" role="menu">
-                {packageDropdownLinks.map((item) => (
-                  <Link
-                    key={item.to}
-                    to={item.to}
-                    className={`nav-dropdown-item nav-dropdown-all ${
-                      pathname === item.to ? 'current' : ''
-                    }`}
-                    role="menuitem"
-                    onClick={() => setDropdownOpen(false)}
-                  >
-                    <span>{item.label}</span>
-                    <span className="nav-dropdown-meta">{item.meta}</span>
-                  </Link>
-                ))}
+                <div className="nav-dropdown-heading">Explore Circuits &amp; Guides</div>
+                <div className="nav-dropdown-row-main">
+                  {packageDropdownLinks.map((item) => (
+                    <Link
+                      key={item.to}
+                      to={item.to}
+                      className={`nav-dropdown-tile ${
+                        pathname === item.to ? 'current' : ''
+                      }`}
+                      role="menuitem"
+                      onClick={() => setDropdownOpen(false)}
+                    >
+                      <span className="nav-dropdown-tile-title">{item.label}</span>
+                      <span className="nav-dropdown-meta">{item.meta}</span>
+                    </Link>
+                  ))}
+                </div>
 
                 <div className="nav-dropdown-divider" />
-                <div className="nav-dropdown-heading">Featured Yatras</div>
+                <div className="nav-dropdown-heading">Featured Yatra Packages</div>
 
-                {packages.map((pkg) => (
-                  <Link
-                    key={pkg.id}
-                    to={`/package/${pkg.id}`}
-                    className={`nav-dropdown-item ${
-                      pathname === `/package/${pkg.id}` ? 'current' : ''
-                    }`}
-                    role="menuitem"
-                    onClick={() => setDropdownOpen(false)}
-                  >
-                    <span>{pkg.title}</span>
-                    <span className="nav-dropdown-meta">
-                      {pkg.nights}N / {pkg.days}D
-                    </span>
-                  </Link>
-                ))}
+                <div className="nav-dropdown-row-yatras">
+                  {packages.map((pkg) => (
+                    <Link
+                      key={pkg.id}
+                      to={`/package/${pkg.id}`}
+                      className={`nav-dropdown-item ${
+                        pathname === `/package/${pkg.id}` ? 'current' : ''
+                      }`}
+                      role="menuitem"
+                      onClick={() => setDropdownOpen(false)}
+                    >
+                      <span>{pkg.title}</span>
+                      <span className="nav-dropdown-meta">
+                        {pkg.nights}N / {pkg.days}D
+                      </span>
+                    </Link>
+                  ))}
+                </div>
               </div>
             </li>
 
