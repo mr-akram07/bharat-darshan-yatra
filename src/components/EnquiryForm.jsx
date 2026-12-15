@@ -4,7 +4,8 @@ import { packages } from '../data/packages';
 import { heritageTours } from '../data/heritageTours';
 
 const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
-const WEB3FORMS_ACCESS_KEY = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || '';
+const WEB3FORMS_ACCESS_KEY =
+  import.meta.env.VITE_WEB3FORMS_ACCESS_KEY || 'ed5b8bbc-f650-4c6f-87eb-231fe06bd5e7';
 
 function normalizeIndianPhone(raw) {
   const digits = raw.replace(/\D/g, '');
